@@ -1,0 +1,33 @@
+======================================================================
+ELEMENT TESTER - TEST SESSION LOG
+======================================================================
+Session ID:    ET_ELOV1163
+Start Time:    2026-04-20 07:26:21
+Computer:      FRY-TESTER238
+Work Order:    77908
+Part Number:   8074599
+Configuration: {'voltage': 230, 'wattage': 7000, 'resistance_range': (22.4, 24.4)}
+----------------------------------------------------------------------
+
+[07:26:50] MEASUREMENT TEST - Attempt #1
+    Result: FAIL
+    Message: LP1to6 = 21.8Ω (expected 22.4–24.4Ω)<br>RP1to6 = 21.6Ω (expected 22.4–24.4Ω)<br>LP2to5 = 22.1Ω (expected 22.4–24.4Ω)<br>RP2to5 = 22.0Ω (expected 22.4–24.4Ω)<br>LP3to4 = 21.9Ω (expected 22.4–24.4Ω)<br>RP3to4 = 21.9Ω (expected 22.4–24.4Ω)
+    Pin Readings:
+        Pin 1 to 6 (L): 21.8
+        Pin 2 to 5 (L): 22.1
+        Pin 3 to 4 (L): 21.9
+        Pin 1 to 6 (R): 21.6
+        Pin 2 to 5 (R): 22.0
+        Pin 3 to 4 (R): 21.9
+
+----------------------------------------------------------------------
+SESSION SUMMARY
+----------------------------------------------------------------------
+End Time:      2026-04-20 07:26:59
+Duration:      37.4 seconds
+Hipot Attempts:       0
+Measurement Attempts: 1
+
+FINAL RESULT: FAIL
+Notes: Mode: normal | Measuring failed: LP1to6 = 21.8Ω (expected 22.4–24.4Ω)<br>RP1to6 = 21.6Ω (expected 22.4–24.4Ω)<br>LP2to5 = 22.1Ω (expected 22.4–24.4Ω)<br>RP2to5 = 22.0Ω (expected 22.4–24.4Ω)<br>LP3to4 = 21.9Ω (expected 22.4–24.4Ω)<br>RP3to4 = 21.9Ω (expected 22.4–24.4Ω) (operator cancelled)
+======================================================================

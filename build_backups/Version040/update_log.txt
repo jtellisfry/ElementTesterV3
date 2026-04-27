@@ -1,0 +1,1 @@
+2026-04-01 15:55:00 - mini update for the scanning behavior when it comes to character length requirement and numbers vs letters

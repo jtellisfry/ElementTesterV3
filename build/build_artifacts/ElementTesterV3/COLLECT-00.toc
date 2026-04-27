@@ -1,0 +1,1483 @@
+([('ElementTesterV3.exe',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV3\\build\\build_artifacts\\ElementTesterV3\\ElementTesterV3.exe',
+   'EXECUTABLE'),
+  ('win32\\perfmondata.dll',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\perfmondata.dll',
+   'BINARY'),
+  ('win32\\pythonservice.exe',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\pythonservice.exe',
+   'BINARY'),
+  ('pywin32_system32\\pythoncom313.dll',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\pywin32_system32\\pythoncom313.dll',
+   'BINARY'),
+  ('pywin32_system32\\pywintypes313.dll',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\pywin32_system32\\pywintypes313.dll',
+   'BINARY'),
+  ('python313.dll', 'C:\\Program Files\\Python313\\python313.dll', 'BINARY'),
+  ('PyQt6\\Qt6\\plugins\\platforms\\qminimal.dll',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\plugins\\platforms\\qminimal.dll',
+   'BINARY'),
+  ('PyQt6\\Qt6\\plugins\\imageformats\\qwbmp.dll',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\plugins\\imageformats\\qwbmp.dll',
+   'BINARY'),
+  ('PyQt6\\Qt6\\plugins\\imageformats\\qsvg.dll',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\plugins\\imageformats\\qsvg.dll',
+   'BINARY'),
+  ('PyQt6\\Qt6\\plugins\\platforms\\qwindows.dll',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\plugins\\platforms\\qwindows.dll',
+   'BINARY'),
+  ('PyQt6\\Qt6\\plugins\\imageformats\\qjpeg.dll',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\plugins\\imageformats\\qjpeg.dll',
+   'BINARY'),
+  ('PyQt6\\Qt6\\plugins\\imageformats\\qicns.dll',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\plugins\\imageformats\\qicns.dll',
+   'BINARY'),
+  ('PyQt6\\Qt6\\plugins\\imageformats\\qpdf.dll',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\plugins\\imageformats\\qpdf.dll',
+   'BINARY'),
+  ('PyQt6\\Qt6\\plugins\\imageformats\\qtga.dll',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\plugins\\imageformats\\qtga.dll',
+   'BINARY'),
+  ('PyQt6\\Qt6\\plugins\\platforms\\qoffscreen.dll',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\plugins\\platforms\\qoffscreen.dll',
+   'BINARY'),
+  ('PyQt6\\Qt6\\plugins\\iconengines\\qsvgicon.dll',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\plugins\\iconengines\\qsvgicon.dll',
+   'BINARY'),
+  ('PyQt6\\Qt6\\plugins\\generic\\qtuiotouchplugin.dll',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\plugins\\generic\\qtuiotouchplugin.dll',
+   'BINARY'),
+  ('PyQt6\\Qt6\\plugins\\imageformats\\qtiff.dll',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\plugins\\imageformats\\qtiff.dll',
+   'BINARY'),
+  ('PyQt6\\Qt6\\plugins\\imageformats\\qico.dll',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\plugins\\imageformats\\qico.dll',
+   'BINARY'),
+  ('PyQt6\\Qt6\\plugins\\imageformats\\qwebp.dll',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\plugins\\imageformats\\qwebp.dll',
+   'BINARY'),
+  ('PyQt6\\Qt6\\plugins\\imageformats\\qgif.dll',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\plugins\\imageformats\\qgif.dll',
+   'BINARY'),
+  ('PyQt6\\Qt6\\plugins\\styles\\qmodernwindowsstyle.dll',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\plugins\\styles\\qmodernwindowsstyle.dll',
+   'BINARY'),
+  ('PyQt6\\Qt6\\bin\\opengl32sw.dll',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\bin\\opengl32sw.dll',
+   'BINARY'),
+  ('_decimal.pyd',
+   'C:\\Program Files\\Python313\\DLLs\\_decimal.pyd',
+   'EXTENSION'),
+  ('_hashlib.pyd',
+   'C:\\Program Files\\Python313\\DLLs\\_hashlib.pyd',
+   'EXTENSION'),
+  ('select.pyd', 'C:\\Program Files\\Python313\\DLLs\\select.pyd', 'EXTENSION'),
+  ('_socket.pyd',
+   'C:\\Program Files\\Python313\\DLLs\\_socket.pyd',
+   'EXTENSION'),
+  ('unicodedata.pyd',
+   'C:\\Program Files\\Python313\\DLLs\\unicodedata.pyd',
+   'EXTENSION'),
+  ('_lzma.pyd', 'C:\\Program Files\\Python313\\DLLs\\_lzma.pyd', 'EXTENSION'),
+  ('_bz2.pyd', 'C:\\Program Files\\Python313\\DLLs\\_bz2.pyd', 'EXTENSION'),
+  ('win32\\win32gui.pyd',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\win32gui.pyd',
+   'EXTENSION'),
+  ('win32\\win32console.pyd',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\win32console.pyd',
+   'EXTENSION'),
+  ('win32\\win32wnet.pyd',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\win32wnet.pyd',
+   'EXTENSION'),
+  ('win32\\win32ts.pyd',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\win32ts.pyd',
+   'EXTENSION'),
+  ('win32\\win32transaction.pyd',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\win32transaction.pyd',
+   'EXTENSION'),
+  ('win32\\win32trace.pyd',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\win32trace.pyd',
+   'EXTENSION'),
+  ('win32\\win32service.pyd',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\win32service.pyd',
+   'EXTENSION'),
+  ('win32\\win32security.pyd',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\win32security.pyd',
+   'EXTENSION'),
+  ('win32\\win32ras.pyd',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\win32ras.pyd',
+   'EXTENSION'),
+  ('win32\\win32profile.pyd',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\win32profile.pyd',
+   'EXTENSION'),
+  ('win32\\win32process.pyd',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\win32process.pyd',
+   'EXTENSION'),
+  ('win32\\win32print.pyd',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\win32print.pyd',
+   'EXTENSION'),
+  ('win32\\win32pipe.pyd',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\win32pipe.pyd',
+   'EXTENSION'),
+  ('win32\\win32pdh.pyd',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\win32pdh.pyd',
+   'EXTENSION'),
+  ('win32\\win32net.pyd',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\win32net.pyd',
+   'EXTENSION'),
+  ('win32\\win32lz.pyd',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\win32lz.pyd',
+   'EXTENSION'),
+  ('win32\\win32job.pyd',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\win32job.pyd',
+   'EXTENSION'),
+  ('win32\\win32inet.pyd',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\win32inet.pyd',
+   'EXTENSION'),
+  ('win32\\win32help.pyd',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\win32help.pyd',
+   'EXTENSION'),
+  ('win32\\win32file.pyd',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\win32file.pyd',
+   'EXTENSION'),
+  ('win32\\win32evtlog.pyd',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\win32evtlog.pyd',
+   'EXTENSION'),
+  ('win32\\win32event.pyd',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\win32event.pyd',
+   'EXTENSION'),
+  ('win32\\win32crypt.pyd',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\win32crypt.pyd',
+   'EXTENSION'),
+  ('win32\\win32cred.pyd',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\win32cred.pyd',
+   'EXTENSION'),
+  ('win32\\win32clipboard.pyd',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\win32clipboard.pyd',
+   'EXTENSION'),
+  ('win32\\win32api.pyd',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\win32api.pyd',
+   'EXTENSION'),
+  ('win32\\timer.pyd',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\timer.pyd',
+   'EXTENSION'),
+  ('win32\\servicemanager.pyd',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\servicemanager.pyd',
+   'EXTENSION'),
+  ('win32\\perfmon.pyd',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\perfmon.pyd',
+   'EXTENSION'),
+  ('win32\\odbc.pyd',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\odbc.pyd',
+   'EXTENSION'),
+  ('win32\\mmapfile.pyd',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\mmapfile.pyd',
+   'EXTENSION'),
+  ('win32\\_winxptheme.pyd',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\_winxptheme.pyd',
+   'EXTENSION'),
+  ('win32\\_win32sysloader.pyd',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\_win32sysloader.pyd',
+   'EXTENSION'),
+  ('Pythonwin\\win32ui.pyd',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\Pythonwin\\win32ui.pyd',
+   'EXTENSION'),
+  ('PyQt6\\QtCore.pyd',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\QtCore.pyd',
+   'EXTENSION'),
+  ('PyQt6\\sip.cp313-win_amd64.pyd',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\sip.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('PyQt6\\QtGui.pyd',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\QtGui.pyd',
+   'EXTENSION'),
+  ('_ctypes.pyd',
+   'C:\\Program Files\\Python313\\DLLs\\_ctypes.pyd',
+   'EXTENSION'),
+  ('hid.cp313-win_amd64.pyd',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\hid.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('PyQt6\\QtWidgets.pyd',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\QtWidgets.pyd',
+   'EXTENSION'),
+  ('api-ms-win-crt-string-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\Semeru\\jdk-21.0.6.7-openj9\\bin\\api-ms-win-crt-string-l1-1-0.dll',
+   'BINARY'),
+  ('VCRUNTIME140.dll',
+   'C:\\Program Files\\Python313\\VCRUNTIME140.dll',
+   'BINARY'),
+  ('api-ms-win-crt-runtime-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\Semeru\\jdk-21.0.6.7-openj9\\bin\\api-ms-win-crt-runtime-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-crt-stdio-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\Semeru\\jdk-21.0.6.7-openj9\\bin\\api-ms-win-crt-stdio-l1-1-0.dll',
+   'BINARY'),
+  ('VCRUNTIME140_1.dll',
+   'C:\\Program Files\\Python313\\VCRUNTIME140_1.dll',
+   'BINARY'),
+  ('api-ms-win-crt-math-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\Semeru\\jdk-21.0.6.7-openj9\\bin\\api-ms-win-crt-math-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-crt-heap-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\Semeru\\jdk-21.0.6.7-openj9\\bin\\api-ms-win-crt-heap-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-crt-locale-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\Semeru\\jdk-21.0.6.7-openj9\\bin\\api-ms-win-crt-locale-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-crt-utility-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\Semeru\\jdk-21.0.6.7-openj9\\bin\\api-ms-win-crt-utility-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-crt-time-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\Semeru\\jdk-21.0.6.7-openj9\\bin\\api-ms-win-crt-time-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-crt-convert-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\Semeru\\jdk-21.0.6.7-openj9\\bin\\api-ms-win-crt-convert-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-crt-environment-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\Semeru\\jdk-21.0.6.7-openj9\\bin\\api-ms-win-crt-environment-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-crt-process-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\Semeru\\jdk-21.0.6.7-openj9\\bin\\api-ms-win-crt-process-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-crt-conio-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\Semeru\\jdk-21.0.6.7-openj9\\bin\\api-ms-win-crt-conio-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-crt-filesystem-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\Semeru\\jdk-21.0.6.7-openj9\\bin\\api-ms-win-crt-filesystem-l1-1-0.dll',
+   'BINARY'),
+  ('PyQt6\\Qt6\\bin\\Qt6Core.dll',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\bin\\Qt6Core.dll',
+   'BINARY'),
+  ('PyQt6\\Qt6\\bin\\Qt6Gui.dll',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\bin\\Qt6Gui.dll',
+   'BINARY'),
+  ('PyQt6\\Qt6\\bin\\Qt6Svg.dll',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\bin\\Qt6Svg.dll',
+   'BINARY'),
+  ('PyQt6\\Qt6\\bin\\MSVCP140.dll',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\bin\\MSVCP140.dll',
+   'BINARY'),
+  ('PyQt6\\Qt6\\bin\\Qt6Pdf.dll',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\bin\\Qt6Pdf.dll',
+   'BINARY'),
+  ('PyQt6\\Qt6\\bin\\Qt6Network.dll',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\bin\\Qt6Network.dll',
+   'BINARY'),
+  ('PyQt6\\Qt6\\bin\\Qt6Widgets.dll',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\bin\\Qt6Widgets.dll',
+   'BINARY'),
+  ('libcrypto-3.dll',
+   'C:\\Program Files\\Python313\\DLLs\\libcrypto-3.dll',
+   'BINARY'),
+  ('Pythonwin\\mfc140u.dll',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\Pythonwin\\mfc140u.dll',
+   'BINARY'),
+  ('python3.dll', 'C:\\Program Files\\Python313\\python3.dll', 'BINARY'),
+  ('PyQt6\\Qt6\\bin\\MSVCP140_2.dll',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\bin\\MSVCP140_2.dll',
+   'BINARY'),
+  ('libffi-8.dll',
+   'C:\\Program Files\\Python313\\DLLs\\libffi-8.dll',
+   'BINARY'),
+  ('ucrtbase.dll',
+   'C:\\Program Files\\Semeru\\jdk-21.0.6.7-openj9\\bin\\ucrtbase.dll',
+   'BINARY'),
+  ('api-ms-win-core-synch-l1-2-0.dll',
+   'C:\\Program '
+   'Files\\Semeru\\jdk-21.0.6.7-openj9\\bin\\api-ms-win-core-synch-l1-2-0.dll',
+   'BINARY'),
+  ('PyQt6\\Qt6\\bin\\MSVCP140_1.dll',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\bin\\MSVCP140_1.dll',
+   'BINARY'),
+  ('PyQt6\\Qt6\\bin\\VCRUNTIME140_1.dll',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\bin\\VCRUNTIME140_1.dll',
+   'BINARY'),
+  ('PyQt6\\Qt6\\bin\\VCRUNTIME140.dll',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\bin\\VCRUNTIME140.dll',
+   'BINARY'),
+  ('api-ms-win-crt-multibyte-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\Semeru\\jdk-21.0.6.7-openj9\\bin\\api-ms-win-crt-multibyte-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-libraryloader-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\Semeru\\jdk-21.0.6.7-openj9\\bin\\api-ms-win-core-libraryloader-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-localization-l1-2-0.dll',
+   'C:\\Program '
+   'Files\\Semeru\\jdk-21.0.6.7-openj9\\bin\\api-ms-win-core-localization-l1-2-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-file-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\Semeru\\jdk-21.0.6.7-openj9\\bin\\api-ms-win-core-file-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-file-l2-1-0.dll',
+   'C:\\Program '
+   'Files\\Semeru\\jdk-21.0.6.7-openj9\\bin\\api-ms-win-core-file-l2-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-interlocked-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\Semeru\\jdk-21.0.6.7-openj9\\bin\\api-ms-win-core-interlocked-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-util-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\Semeru\\jdk-21.0.6.7-openj9\\bin\\api-ms-win-core-util-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-handle-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\Semeru\\jdk-21.0.6.7-openj9\\bin\\api-ms-win-core-handle-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-processenvironment-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\Semeru\\jdk-21.0.6.7-openj9\\bin\\api-ms-win-core-processenvironment-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-datetime-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\Semeru\\jdk-21.0.6.7-openj9\\bin\\api-ms-win-core-datetime-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-processthreads-l1-1-1.dll',
+   'C:\\Program '
+   'Files\\Semeru\\jdk-21.0.6.7-openj9\\bin\\api-ms-win-core-processthreads-l1-1-1.dll',
+   'BINARY'),
+  ('api-ms-win-core-console-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\Semeru\\jdk-21.0.6.7-openj9\\bin\\api-ms-win-core-console-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-file-l1-2-0.dll',
+   'C:\\Program '
+   'Files\\Semeru\\jdk-21.0.6.7-openj9\\bin\\api-ms-win-core-file-l1-2-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-heap-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\Semeru\\jdk-21.0.6.7-openj9\\bin\\api-ms-win-core-heap-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-sysinfo-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\Semeru\\jdk-21.0.6.7-openj9\\bin\\api-ms-win-core-sysinfo-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-synch-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\Semeru\\jdk-21.0.6.7-openj9\\bin\\api-ms-win-core-synch-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-timezone-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\Semeru\\jdk-21.0.6.7-openj9\\bin\\api-ms-win-core-timezone-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-namedpipe-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\Semeru\\jdk-21.0.6.7-openj9\\bin\\api-ms-win-core-namedpipe-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-errorhandling-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\Semeru\\jdk-21.0.6.7-openj9\\bin\\api-ms-win-core-errorhandling-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-string-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\Semeru\\jdk-21.0.6.7-openj9\\bin\\api-ms-win-core-string-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-memory-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\Semeru\\jdk-21.0.6.7-openj9\\bin\\api-ms-win-core-memory-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-rtlsupport-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\Semeru\\jdk-21.0.6.7-openj9\\bin\\api-ms-win-core-rtlsupport-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-profile-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\Semeru\\jdk-21.0.6.7-openj9\\bin\\api-ms-win-core-profile-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-processthreads-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\Semeru\\jdk-21.0.6.7-openj9\\bin\\api-ms-win-core-processthreads-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-debug-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\Semeru\\jdk-21.0.6.7-openj9\\bin\\api-ms-win-core-debug-l1-1-0.dll',
+   'BINARY'),
+  ('win32\\Demos\\BackupRead_BackupWrite.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\Demos\\BackupRead_BackupWrite.py',
+   'DATA'),
+  ('win32\\Demos\\BackupSeek_streamheaders.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\Demos\\BackupSeek_streamheaders.py',
+   'DATA'),
+  ('win32\\Demos\\CopyFileEx.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\Demos\\CopyFileEx.py',
+   'DATA'),
+  ('win32\\Demos\\CreateFileTransacted_MiniVersion.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\Demos\\CreateFileTransacted_MiniVersion.py',
+   'DATA'),
+  ('win32\\Demos\\EvtFormatMessage.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\Demos\\EvtFormatMessage.py',
+   'DATA'),
+  ('win32\\Demos\\EvtSubscribe_pull.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\Demos\\EvtSubscribe_pull.py',
+   'DATA'),
+  ('win32\\Demos\\EvtSubscribe_push.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\Demos\\EvtSubscribe_push.py',
+   'DATA'),
+  ('win32\\Demos\\FileSecurityTest.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\Demos\\FileSecurityTest.py',
+   'DATA'),
+  ('win32\\Demos\\GetSaveFileName.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\Demos\\GetSaveFileName.py',
+   'DATA'),
+  ('win32\\Demos\\NetValidatePasswordPolicy.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\Demos\\NetValidatePasswordPolicy.py',
+   'DATA'),
+  ('win32\\Demos\\OpenEncryptedFileRaw.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\Demos\\OpenEncryptedFileRaw.py',
+   'DATA'),
+  ('win32\\Demos\\RegCreateKeyTransacted.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\Demos\\RegCreateKeyTransacted.py',
+   'DATA'),
+  ('win32\\Demos\\RegRestoreKey.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\Demos\\RegRestoreKey.py',
+   'DATA'),
+  ('win32\\Demos\\SystemParametersInfo.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\Demos\\SystemParametersInfo.py',
+   'DATA'),
+  ('win32\\Demos\\c_extension\\setup.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\Demos\\c_extension\\setup.py',
+   'DATA'),
+  ('win32\\Demos\\dde\\ddeclient.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\Demos\\dde\\ddeclient.py',
+   'DATA'),
+  ('win32\\Demos\\dde\\ddeserver.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\Demos\\dde\\ddeserver.py',
+   'DATA'),
+  ('win32\\Demos\\desktopmanager.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\Demos\\desktopmanager.py',
+   'DATA'),
+  ('win32\\Demos\\eventLogDemo.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\Demos\\eventLogDemo.py',
+   'DATA'),
+  ('win32\\Demos\\getfilever.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\Demos\\getfilever.py',
+   'DATA'),
+  ('win32\\Demos\\images\\frowny.bmp',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\Demos\\images\\frowny.bmp',
+   'DATA'),
+  ('win32\\Demos\\images\\smiley.bmp',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\Demos\\images\\smiley.bmp',
+   'DATA'),
+  ('win32\\Demos\\mmapfile_demo.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\Demos\\mmapfile_demo.py',
+   'DATA'),
+  ('win32\\Demos\\pipes\\cat.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\Demos\\pipes\\cat.py',
+   'DATA'),
+  ('win32\\Demos\\pipes\\runproc.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\Demos\\pipes\\runproc.py',
+   'DATA'),
+  ('win32\\Demos\\print_desktop.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\Demos\\print_desktop.py',
+   'DATA'),
+  ('win32\\Demos\\rastest.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\Demos\\rastest.py',
+   'DATA'),
+  ('win32\\Demos\\security\\GetTokenInformation.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\Demos\\security\\GetTokenInformation.py',
+   'DATA'),
+  ('win32\\Demos\\security\\account_rights.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\Demos\\security\\account_rights.py',
+   'DATA'),
+  ('win32\\Demos\\security\\explicit_entries.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\Demos\\security\\explicit_entries.py',
+   'DATA'),
+  ('win32\\Demos\\security\\get_policy_info.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\Demos\\security\\get_policy_info.py',
+   'DATA'),
+  ('win32\\Demos\\security\\list_rights.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\Demos\\security\\list_rights.py',
+   'DATA'),
+  ('win32\\Demos\\security\\localized_names.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\Demos\\security\\localized_names.py',
+   'DATA'),
+  ('win32\\Demos\\security\\lsaregevent.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\Demos\\security\\lsaregevent.py',
+   'DATA'),
+  ('win32\\Demos\\security\\lsastore.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\Demos\\security\\lsastore.py',
+   'DATA'),
+  ('win32\\Demos\\security\\query_information.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\Demos\\security\\query_information.py',
+   'DATA'),
+  ('win32\\Demos\\security\\regsave_sa.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\Demos\\security\\regsave_sa.py',
+   'DATA'),
+  ('win32\\Demos\\security\\regsecurity.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\Demos\\security\\regsecurity.py',
+   'DATA'),
+  ('win32\\Demos\\security\\sa_inherit.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\Demos\\security\\sa_inherit.py',
+   'DATA'),
+  ('win32\\Demos\\security\\security_enums.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\Demos\\security\\security_enums.py',
+   'DATA'),
+  ('win32\\Demos\\security\\set_file_audit.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\Demos\\security\\set_file_audit.py',
+   'DATA'),
+  ('win32\\Demos\\security\\set_file_owner.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\Demos\\security\\set_file_owner.py',
+   'DATA'),
+  ('win32\\Demos\\security\\set_policy_info.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\Demos\\security\\set_policy_info.py',
+   'DATA'),
+  ('win32\\Demos\\security\\setkernelobjectsecurity.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\Demos\\security\\setkernelobjectsecurity.py',
+   'DATA'),
+  ('win32\\Demos\\security\\setnamedsecurityinfo.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\Demos\\security\\setnamedsecurityinfo.py',
+   'DATA'),
+  ('win32\\Demos\\security\\setsecurityinfo.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\Demos\\security\\setsecurityinfo.py',
+   'DATA'),
+  ('win32\\Demos\\security\\setuserobjectsecurity.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\Demos\\security\\setuserobjectsecurity.py',
+   'DATA'),
+  ('win32\\Demos\\security\\sspi\\fetch_url.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\Demos\\security\\sspi\\fetch_url.py',
+   'DATA'),
+  ('win32\\Demos\\security\\sspi\\simple_auth.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\Demos\\security\\sspi\\simple_auth.py',
+   'DATA'),
+  ('win32\\Demos\\security\\sspi\\socket_server.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\Demos\\security\\sspi\\socket_server.py',
+   'DATA'),
+  ('win32\\Demos\\security\\sspi\\validate_password.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\Demos\\security\\sspi\\validate_password.py',
+   'DATA'),
+  ('win32\\Demos\\service\\nativePipeTestService.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\Demos\\service\\nativePipeTestService.py',
+   'DATA'),
+  ('win32\\Demos\\service\\pipeTestService.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\Demos\\service\\pipeTestService.py',
+   'DATA'),
+  ('win32\\Demos\\service\\pipeTestServiceClient.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\Demos\\service\\pipeTestServiceClient.py',
+   'DATA'),
+  ('win32\\Demos\\service\\serviceEvents.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\Demos\\service\\serviceEvents.py',
+   'DATA'),
+  ('win32\\Demos\\timer_demo.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\Demos\\timer_demo.py',
+   'DATA'),
+  ('win32\\Demos\\win32clipboardDemo.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\Demos\\win32clipboardDemo.py',
+   'DATA'),
+  ('win32\\Demos\\win32clipboard_bitmapdemo.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\Demos\\win32clipboard_bitmapdemo.py',
+   'DATA'),
+  ('win32\\Demos\\win32comport_demo.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\Demos\\win32comport_demo.py',
+   'DATA'),
+  ('win32\\Demos\\win32console_demo.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\Demos\\win32console_demo.py',
+   'DATA'),
+  ('win32\\Demos\\win32cred_demo.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\Demos\\win32cred_demo.py',
+   'DATA'),
+  ('win32\\Demos\\win32fileDemo.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\Demos\\win32fileDemo.py',
+   'DATA'),
+  ('win32\\Demos\\win32gui_demo.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\Demos\\win32gui_demo.py',
+   'DATA'),
+  ('win32\\Demos\\win32gui_devicenotify.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\Demos\\win32gui_devicenotify.py',
+   'DATA'),
+  ('win32\\Demos\\win32gui_dialog.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\Demos\\win32gui_dialog.py',
+   'DATA'),
+  ('win32\\Demos\\win32gui_menu.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\Demos\\win32gui_menu.py',
+   'DATA'),
+  ('win32\\Demos\\win32gui_taskbar.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\Demos\\win32gui_taskbar.py',
+   'DATA'),
+  ('win32\\Demos\\win32netdemo.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\Demos\\win32netdemo.py',
+   'DATA'),
+  ('win32\\Demos\\win32rcparser_demo.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\Demos\\win32rcparser_demo.py',
+   'DATA'),
+  ('win32\\Demos\\win32servicedemo.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\Demos\\win32servicedemo.py',
+   'DATA'),
+  ('win32\\Demos\\win32ts_logoff_disconnected.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\Demos\\win32ts_logoff_disconnected.py',
+   'DATA'),
+  ('win32\\Demos\\win32wnet\\testwnet.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\Demos\\win32wnet\\testwnet.py',
+   'DATA'),
+  ('win32\\Demos\\win32wnet\\winnetwk.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\Demos\\win32wnet\\winnetwk.py',
+   'DATA'),
+  ('win32\\Demos\\winprocess.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\Demos\\winprocess.py',
+   'DATA'),
+  ('win32\\include\\PyWinTypes.h',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\include\\PyWinTypes.h',
+   'DATA'),
+  ('win32\\lib\\_win32verstamp_pywin32ctypes.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\lib\\_win32verstamp_pywin32ctypes.py',
+   'DATA'),
+  ('win32\\lib\\afxres.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\lib\\afxres.py',
+   'DATA'),
+  ('win32\\lib\\commctrl.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\lib\\commctrl.py',
+   'DATA'),
+  ('win32\\lib\\mmsystem.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\lib\\mmsystem.py',
+   'DATA'),
+  ('win32\\lib\\netbios.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\lib\\netbios.py',
+   'DATA'),
+  ('win32\\lib\\ntsecuritycon.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\lib\\ntsecuritycon.py',
+   'DATA'),
+  ('win32\\lib\\pywin32_bootstrap.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\lib\\pywin32_bootstrap.py',
+   'DATA'),
+  ('win32\\lib\\pywin32_testutil.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\lib\\pywin32_testutil.py',
+   'DATA'),
+  ('win32\\lib\\pywintypes.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\lib\\pywintypes.py',
+   'DATA'),
+  ('win32\\lib\\rasutil.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\lib\\rasutil.py',
+   'DATA'),
+  ('win32\\lib\\regcheck.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\lib\\regcheck.py',
+   'DATA'),
+  ('win32\\lib\\regutil.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\lib\\regutil.py',
+   'DATA'),
+  ('win32\\lib\\sspi.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\lib\\sspi.py',
+   'DATA'),
+  ('win32\\lib\\sspicon.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\lib\\sspicon.py',
+   'DATA'),
+  ('win32\\lib\\win2kras.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\lib\\win2kras.py',
+   'DATA'),
+  ('win32\\lib\\win32con.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\lib\\win32con.py',
+   'DATA'),
+  ('win32\\lib\\win32cryptcon.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\lib\\win32cryptcon.py',
+   'DATA'),
+  ('win32\\lib\\win32evtlogutil.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\lib\\win32evtlogutil.py',
+   'DATA'),
+  ('win32\\lib\\win32gui_struct.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\lib\\win32gui_struct.py',
+   'DATA'),
+  ('win32\\lib\\win32inetcon.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\lib\\win32inetcon.py',
+   'DATA'),
+  ('win32\\lib\\win32netcon.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\lib\\win32netcon.py',
+   'DATA'),
+  ('win32\\lib\\win32pdhquery.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\lib\\win32pdhquery.py',
+   'DATA'),
+  ('win32\\lib\\win32pdhutil.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\lib\\win32pdhutil.py',
+   'DATA'),
+  ('win32\\lib\\win32rcparser.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\lib\\win32rcparser.py',
+   'DATA'),
+  ('win32\\lib\\win32serviceutil.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\lib\\win32serviceutil.py',
+   'DATA'),
+  ('win32\\lib\\win32timezone.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\lib\\win32timezone.py',
+   'DATA'),
+  ('win32\\lib\\win32traceutil.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\lib\\win32traceutil.py',
+   'DATA'),
+  ('win32\\lib\\win32verstamp.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\lib\\win32verstamp.py',
+   'DATA'),
+  ('win32\\lib\\winerror.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\lib\\winerror.py',
+   'DATA'),
+  ('win32\\lib\\winioctlcon.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\lib\\winioctlcon.py',
+   'DATA'),
+  ('win32\\lib\\winnt.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\lib\\winnt.py',
+   'DATA'),
+  ('win32\\lib\\winperf.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\lib\\winperf.py',
+   'DATA'),
+  ('win32\\lib\\winxptheme.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\lib\\winxptheme.py',
+   'DATA'),
+  ('win32\\libs\\pywintypes.lib',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\libs\\pywintypes.lib',
+   'DATA'),
+  ('win32\\license.txt',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\license.txt',
+   'DATA'),
+  ('win32\\scripts\\ControlService.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\scripts\\ControlService.py',
+   'DATA'),
+  ('win32\\scripts\\VersionStamp\\BrandProject.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\scripts\\VersionStamp\\BrandProject.py',
+   'DATA'),
+  ('win32\\scripts\\VersionStamp\\bulkstamp.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\scripts\\VersionStamp\\bulkstamp.py',
+   'DATA'),
+  ('win32\\scripts\\VersionStamp\\vssutil.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\scripts\\VersionStamp\\vssutil.py',
+   'DATA'),
+  ('win32\\scripts\\backupEventLog.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\scripts\\backupEventLog.py',
+   'DATA'),
+  ('win32\\scripts\\h2py.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\scripts\\h2py.py',
+   'DATA'),
+  ('win32\\scripts\\killProcName.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\scripts\\killProcName.py',
+   'DATA'),
+  ('win32\\scripts\\pywin32_postinstall.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\scripts\\pywin32_postinstall.py',
+   'DATA'),
+  ('win32\\scripts\\pywin32_testall.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\scripts\\pywin32_testall.py',
+   'DATA'),
+  ('win32\\scripts\\rasutil.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\scripts\\rasutil.py',
+   'DATA'),
+  ('win32\\scripts\\regsetup.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\scripts\\regsetup.py',
+   'DATA'),
+  ('win32\\scripts\\setup_d.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\scripts\\setup_d.py',
+   'DATA'),
+  ('win32\\test\\handles.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\test\\handles.py',
+   'DATA'),
+  ('win32\\test\\test_clipboard.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\test\\test_clipboard.py',
+   'DATA'),
+  ('win32\\test\\test_exceptions.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\test\\test_exceptions.py',
+   'DATA'),
+  ('win32\\test\\test_odbc.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\test\\test_odbc.py',
+   'DATA'),
+  ('win32\\test\\test_pywintypes.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\test\\test_pywintypes.py',
+   'DATA'),
+  ('win32\\test\\test_security.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\test\\test_security.py',
+   'DATA'),
+  ('win32\\test\\test_sspi.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\test\\test_sspi.py',
+   'DATA'),
+  ('win32\\test\\test_win32api.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\test\\test_win32api.py',
+   'DATA'),
+  ('win32\\test\\test_win32clipboard.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\test\\test_win32clipboard.py',
+   'DATA'),
+  ('win32\\test\\test_win32cred.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\test\\test_win32cred.py',
+   'DATA'),
+  ('win32\\test\\test_win32crypt.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\test\\test_win32crypt.py',
+   'DATA'),
+  ('win32\\test\\test_win32event.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\test\\test_win32event.py',
+   'DATA'),
+  ('win32\\test\\test_win32file.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\test\\test_win32file.py',
+   'DATA'),
+  ('win32\\test\\test_win32gui.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\test\\test_win32gui.py',
+   'DATA'),
+  ('win32\\test\\test_win32guistruct.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\test\\test_win32guistruct.py',
+   'DATA'),
+  ('win32\\test\\test_win32inet.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\test\\test_win32inet.py',
+   'DATA'),
+  ('win32\\test\\test_win32net.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\test\\test_win32net.py',
+   'DATA'),
+  ('win32\\test\\test_win32pipe.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\test\\test_win32pipe.py',
+   'DATA'),
+  ('win32\\test\\test_win32print.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\test\\test_win32print.py',
+   'DATA'),
+  ('win32\\test\\test_win32profile.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\test\\test_win32profile.py',
+   'DATA'),
+  ('win32\\test\\test_win32rcparser.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\test\\test_win32rcparser.py',
+   'DATA'),
+  ('win32\\test\\test_win32timezone.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\test\\test_win32timezone.py',
+   'DATA'),
+  ('win32\\test\\test_win32trace.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\test\\test_win32trace.py',
+   'DATA'),
+  ('win32\\test\\test_win32ts.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\test\\test_win32ts.py',
+   'DATA'),
+  ('win32\\test\\test_win32wnet.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\test\\test_win32wnet.py',
+   'DATA'),
+  ('win32\\test\\testall.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\test\\testall.py',
+   'DATA'),
+  ('win32\\test\\win32rcparser\\python.bmp',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\test\\win32rcparser\\python.bmp',
+   'DATA'),
+  ('win32\\test\\win32rcparser\\python.ico',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\test\\win32rcparser\\python.ico',
+   'DATA'),
+  ('win32\\test\\win32rcparser\\test.h',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\test\\win32rcparser\\test.h',
+   'DATA'),
+  ('win32\\test\\win32rcparser\\test.rc',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\test\\win32rcparser\\test.rc',
+   'DATA'),
+  ('win32\\winxpgui.py',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\win32\\winxpgui.py',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_help_ko.qm',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_ko.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_help_pl.qm',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_pl.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_help_en.qm',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_en.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qtbase_it.qm',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_it.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_hu.qm',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_hu.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qtbase_ar.qm',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_ar.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_lg.qm',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_lg.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qtbase_sv.qm',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_sv.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_help_uk.qm',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_uk.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qtbase_gd.qm',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_gd.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qtbase_ja.qm',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_ja.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_help_pt_BR.qm',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_pt_BR.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qtbase_hr.qm',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_hr.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qtbase_nl.qm',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_nl.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_ar.qm',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_ar.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_help_bg.qm',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_bg.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qtbase_pl.qm',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_pl.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_help_sl.qm',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_sl.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_zh_CN.qm',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_zh_CN.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_sk.qm',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_sk.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qtbase_ru.qm',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_ru.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_nn.qm',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_nn.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qtbase_de.qm',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_de.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_pt_BR.qm',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_pt_BR.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_help_cs.qm',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_cs.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_help_ca.qm',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_ca.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_tr.qm',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_tr.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_he.qm',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_he.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qtbase_uk.qm',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_uk.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_ko.qm',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_ko.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qtbase_fr.qm',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_fr.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qtbase_en.qm',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_en.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_help_nn.qm',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_nn.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_pt_PT.qm',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_pt_PT.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qtbase_cs.qm',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_cs.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_help_es.qm',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_es.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_ja.qm',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_ja.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_lv.qm',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_lv.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_sv.qm',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_sv.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_help_hr.qm',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_hr.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_fr.qm',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_fr.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_ca.qm',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_ca.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_bg.qm',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_bg.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qtbase_zh_TW.qm',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_zh_TW.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qtbase_ca.qm',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_ca.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qtbase_fa.qm',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_fa.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_gd.qm',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_gd.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qtbase_bg.qm',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_bg.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qtbase_nn.qm',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_nn.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_gl.qm',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_gl.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_nl.qm',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_nl.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qtbase_lg.qm',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_lg.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_help_it.qm',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_it.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_it.qm',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_it.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_help_ru.qm',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_ru.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_help_sv.qm',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_sv.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_sl.qm',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_sl.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qtbase_ko.qm',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_ko.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_uk.qm',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_uk.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_de.qm',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_de.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qtbase_es.qm',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_es.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_help_de.qm',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_de.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_help_zh_CN.qm',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_zh_CN.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qtbase_pt_BR.qm',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_pt_BR.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qtbase_he.qm',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_he.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_fa.qm',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_fa.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_cs.qm',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_cs.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_ka.qm',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_ka.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qtbase_lv.qm',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_lv.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_zh_TW.qm',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_zh_TW.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_en.qm',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_en.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_help_da.qm',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_da.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_ru.qm',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_ru.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_help_fr.qm',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_fr.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_pl.qm',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_pl.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_da.qm',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_da.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_help_ja.qm',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_ja.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_help_gl.qm',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_gl.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qtbase_fi.qm',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_fi.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qtbase_zh_CN.qm',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_zh_CN.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_help_zh_TW.qm',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_zh_TW.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_help_tr.qm',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_tr.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qtbase_tr.qm',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_tr.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qtbase_da.qm',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_da.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_help_nl.qm',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_nl.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_help_ka.qm',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_ka.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_fi.qm',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_fi.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qtbase_sk.qm',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_sk.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qtbase_hu.qm',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_hu.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_help_ar.qm',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_ar.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qtbase_ka.qm',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_ka.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_es.qm',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_es.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_hr.qm',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_hr.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_lt.qm',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_lt.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_help_sk.qm',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_sk.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_help_hu.qm',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_hu.qm',
+   'DATA'),
+  ('base_library.zip',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV3\\build\\build_artifacts\\ElementTesterV3\\base_library.zip',
+   'DATA')],)

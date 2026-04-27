@@ -1,0 +1,64 @@
+('\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+ 'Information\\ElementTester\\ElementTesterV3\\build\\build_artifacts\\ElementTesterV3\\ElementTesterV3.pkg',
+ {'BINARY': True,
+  'DATA': True,
+  'EXECUTABLE': True,
+  'EXTENSION': True,
+  'PYMODULE': True,
+  'PYSOURCE': True,
+  'PYZ': False,
+  'SPLASH': True,
+  'SYMLINK': False},
+ [('pyi-contents-directory _internal', '', 'OPTION'),
+  ('PYZ-00.pyz',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV3\\build\\build_artifacts\\ElementTesterV3\\PYZ-00.pyz',
+   'PYZ'),
+  ('struct',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV3\\build\\build_artifacts\\ElementTesterV3\\localpycs\\struct.pyc',
+   'PYMODULE'),
+  ('pyimod01_archive',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV3\\build\\build_artifacts\\ElementTesterV3\\localpycs\\pyimod01_archive.pyc',
+   'PYMODULE'),
+  ('pyimod02_importers',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV3\\build\\build_artifacts\\ElementTesterV3\\localpycs\\pyimod02_importers.pyc',
+   'PYMODULE'),
+  ('pyimod03_ctypes',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV3\\build\\build_artifacts\\ElementTesterV3\\localpycs\\pyimod03_ctypes.pyc',
+   'PYMODULE'),
+  ('pyimod04_pywin32',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV3\\build\\build_artifacts\\ElementTesterV3\\localpycs\\pyimod04_pywin32.pyc',
+   'PYMODULE'),
+  ('pyiboot01_bootstrap',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyInstaller\\loader\\pyiboot01_bootstrap.py',
+   'PYSOURCE'),
+  ('pyi_rth_inspect',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks\\pyi_rth_inspect.py',
+   'PYSOURCE'),
+  ('pyi_rth_pyqt6',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks\\pyi_rth_pyqt6.py',
+   'PYSOURCE'),
+  ('pyi_rth_pkgutil',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV2\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks\\pyi_rth_pkgutil.py',
+   'PYSOURCE'),
+  ('test_runner',
+   '\\\\fryfs001v\\eng\\DEPTS\\LAB\\Test Engineering\\Tester '
+   'Information\\ElementTester\\ElementTesterV3\\src\\element_tester\\system\\core\\test_runner.py',
+   'PYSOURCE')],
+ 'python313.dll',
+ True,
+ False,
+ False,
+ [],
+ None,
+ None,
+ None)
