@@ -1,0 +1,38 @@
+======================================================================
+ELEMENT TESTER - TEST SESSION LOG
+======================================================================
+Session ID:    ET_ELOV1433
+Start Time:    2026-04-29 13:03:43
+Computer:      FRY-TESTER238
+Work Order:    11111
+Part Number:   1111111
+Configuration: {'voltage': 240, 'wattage': 8500, 'resistance_range': (19.0, 21.3)}
+----------------------------------------------------------------------
+
+[13:04:00] MEASUREMENT TEST - Attempt #1
+    Result: PASS
+    Message: All measurements within limits
+    Pin Readings:
+        Pin 1 to 6 (L): 20.3
+        Pin 2 to 5 (L): 20.9
+        Pin 3 to 4 (L): 19.7
+        Pin 1 to 6 (R): 19.5
+        Pin 2 to 5 (R): 20.0
+        Pin 3 to 4 (R): 19.7
+
+[13:04:10] HIPOT TEST - Attempt #1
+    Result: FAIL
+    Message: Hipot test failed: 01,ACW,Cont. Hi-Lmt,----,----,2.0
+    Raw: Hipot test failed: 01,ACW,Cont. Hi-Lmt,----,----,2.0
+
+----------------------------------------------------------------------
+SESSION SUMMARY
+----------------------------------------------------------------------
+End Time:      2026-04-29 13:04:11
+Duration:      28.9 seconds
+Hipot Attempts:       1
+Measurement Attempts: 1
+
+FINAL RESULT: FAIL
+Notes: Mode: normal | Hipot failed: Hipot test failed: 01,ACW,Cont. Hi-Lmt,----,----,2.0 (operator cancelled)
+======================================================================

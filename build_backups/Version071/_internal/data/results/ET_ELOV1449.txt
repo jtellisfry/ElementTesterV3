@@ -1,0 +1,110 @@
+======================================================================
+ELEMENT TESTER - TEST SESSION LOG
+======================================================================
+Session ID:    ET_ELOV1449
+Start Time:    2026-04-30 05:57:11
+Computer:      FRY-TESTER238
+Work Order:    78883
+Part Number:   8074599
+Configuration: {'voltage': 230, 'wattage': 7000, 'resistance_range': (20.0, 22.2)}
+----------------------------------------------------------------------
+
+[05:57:30] MEASUREMENT TEST - Attempt #1
+    Result: FAIL
+    Message: LP1to6 = 22.4Ω (expected 20.0–22.2Ω)<br>RP1to6 = 22.5Ω (expected 20.0–22.2Ω)<br>LP2to5 = 22.5Ω (expected 20.0–22.2Ω)<br>RP2to5 = 22.4Ω (expected 20.0–22.2Ω)<br>RP3to4 = 22.3Ω (expected 20.0–22.2Ω)
+    Pin Readings:
+        Pin 1 to 6 (L): 22.4
+        Pin 2 to 5 (L): 22.5
+        Pin 3 to 4 (L): 22.1
+        Pin 1 to 6 (R): 22.5
+        Pin 2 to 5 (R): 22.4
+        Pin 3 to 4 (R): 22.3
+
+[06:04:57] MEASUREMENT TEST - Attempt #2
+    Result: FAIL
+    Message: LP1to6 = 22.4Ω (expected 20.0–22.2Ω)<br>RP1to6 = 22.5Ω (expected 20.0–22.2Ω)<br>LP2to5 = 23.3Ω (expected 20.0–22.2Ω)<br>RP2to5 = 22.4Ω (expected 20.0–22.2Ω)<br>RP3to4 = 22.3Ω (expected 20.0–22.2Ω)
+    Pin Readings:
+        Pin 1 to 6 (L): 22.4
+        Pin 2 to 5 (L): 23.3
+        Pin 3 to 4 (L): 22.1
+        Pin 1 to 6 (R): 22.5
+        Pin 2 to 5 (R): 22.4
+        Pin 3 to 4 (R): 22.3
+
+[06:05:22] MEASUREMENT TEST - Attempt #3
+    Result: FAIL
+    Message: LP1to6 = 22.5Ω (expected 20.0–22.2Ω)<br>RP1to6 = 22.5Ω (expected 20.0–22.2Ω)<br>LP2to5 = 22.5Ω (expected 20.0–22.2Ω)<br>RP2to5 = 22.4Ω (expected 20.0–22.2Ω)<br>RP3to4 = 22.3Ω (expected 20.0–22.2Ω)
+    Pin Readings:
+        Pin 1 to 6 (L): 22.5
+        Pin 2 to 5 (L): 22.5
+        Pin 3 to 4 (L): 22.1
+        Pin 1 to 6 (R): 22.5
+        Pin 2 to 5 (R): 22.4
+        Pin 3 to 4 (R): 22.3
+
+[06:05:43] MEASUREMENT TEST - Attempt #4
+    Result: FAIL
+    Message: LP1to6 = 22.4Ω (expected 20.0–22.2Ω)<br>RP1to6 = 22.5Ω (expected 20.0–22.2Ω)<br>LP2to5 = 22.7Ω (expected 20.0–22.2Ω)<br>RP2to5 = 22.4Ω (expected 20.0–22.2Ω)<br>RP3to4 = 22.3Ω (expected 20.0–22.2Ω)
+    Pin Readings:
+        Pin 1 to 6 (L): 22.4
+        Pin 2 to 5 (L): 22.7
+        Pin 3 to 4 (L): 22.1
+        Pin 1 to 6 (R): 22.5
+        Pin 2 to 5 (R): 22.4
+        Pin 3 to 4 (R): 22.3
+
+[06:13:32] MEASUREMENT TEST - Attempt #5
+    Result: FAIL
+    Message: LP1to6 = 22.4Ω (expected 20.0–22.2Ω)<br>RP1to6 = 22.5Ω (expected 20.0–22.2Ω)<br>LP2to5 = 22.6Ω (expected 20.0–22.2Ω)<br>RP2to5 = 22.4Ω (expected 20.0–22.2Ω)<br>RP3to4 = 22.3Ω (expected 20.0–22.2Ω)
+    Pin Readings:
+        Pin 1 to 6 (L): 22.4
+        Pin 2 to 5 (L): 22.6
+        Pin 3 to 4 (L): 22.1
+        Pin 1 to 6 (R): 22.5
+        Pin 2 to 5 (R): 22.4
+        Pin 3 to 4 (R): 22.3
+
+[06:13:55] MEASUREMENT TEST - Attempt #6
+    Result: FAIL
+    Message: LP1to6 = 22.5Ω (expected 20.0–22.2Ω)<br>RP1to6 = 22.5Ω (expected 20.0–22.2Ω)<br>LP2to5 = 22.7Ω (expected 20.0–22.2Ω)<br>RP2to5 = 22.4Ω (expected 20.0–22.2Ω)<br>RP3to4 = 22.3Ω (expected 20.0–22.2Ω)
+    Pin Readings:
+        Pin 1 to 6 (L): 22.5
+        Pin 2 to 5 (L): 22.7
+        Pin 3 to 4 (L): 22.1
+        Pin 1 to 6 (R): 22.5
+        Pin 2 to 5 (R): 22.4
+        Pin 3 to 4 (R): 22.3
+
+[06:14:15] MEASUREMENT TEST - Attempt #7
+    Result: FAIL
+    Message: LP1to6 = 3316600.0Ω (expected 20.0–22.2Ω)<br>RP1to6 = 22.5Ω (expected 20.0–22.2Ω)<br>LP2to5 = 3322200.0Ω (expected 20.0–22.2Ω)<br>RP2to5 = 22.4Ω (expected 20.0–22.2Ω)<br>LP3to4 = 3349900.0Ω (expected 20.0–22.2Ω)<br>RP3to4 = 22.3Ω (expected 20.0–22.2Ω)
+    Pin Readings:
+        Pin 1 to 6 (L): 3316600.0
+        Pin 2 to 5 (L): 3322200.0
+        Pin 3 to 4 (L): 3349900.0
+        Pin 1 to 6 (R): 22.5
+        Pin 2 to 5 (R): 22.4
+        Pin 3 to 4 (R): 22.3
+
+[06:14:44] MEASUREMENT TEST - Attempt #8
+    Result: FAIL
+    Message: LP1to6 = 22.4Ω (expected 20.0–22.2Ω)<br>RP1to6 = 22.5Ω (expected 20.0–22.2Ω)<br>LP2to5 = 22.7Ω (expected 20.0–22.2Ω)<br>RP2to5 = 22.4Ω (expected 20.0–22.2Ω)<br>RP3to4 = 22.3Ω (expected 20.0–22.2Ω)
+    Pin Readings:
+        Pin 1 to 6 (L): 22.4
+        Pin 2 to 5 (L): 22.7
+        Pin 3 to 4 (L): 22.1
+        Pin 1 to 6 (R): 22.5
+        Pin 2 to 5 (R): 22.4
+        Pin 3 to 4 (R): 22.3
+
+----------------------------------------------------------------------
+SESSION SUMMARY
+----------------------------------------------------------------------
+End Time:      2026-04-30 07:04:18
+Duration:      4027.3 seconds
+Hipot Attempts:       0
+Measurement Attempts: 8
+
+FINAL RESULT: FAIL
+Notes: Mode: normal | Measuring failed: LP1to6 = 22.4Ω (expected 20.0–22.2Ω)<br>RP1to6 = 22.5Ω (expected 20.0–22.2Ω)<br>LP2to5 = 22.7Ω (expected 20.0–22.2Ω)<br>RP2to5 = 22.4Ω (expected 20.0–22.2Ω)<br>RP3to4 = 22.3Ω (expected 20.0–22.2Ω) (operator cancelled)
+======================================================================

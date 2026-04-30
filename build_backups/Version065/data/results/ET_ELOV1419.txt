@@ -1,0 +1,60 @@
+======================================================================
+ELEMENT TESTER - TEST SESSION LOG
+======================================================================
+Session ID:    ET_ELOV1419
+Start Time:    2026-04-29 08:42:43
+Computer:      FRY-TESTER238
+Work Order:    78355
+Part Number:   8074600
+Configuration: {'voltage': 240, 'wattage': 7000, 'resistance_range': (23.4, 25.9)}
+----------------------------------------------------------------------
+
+[08:42:59] MEASUREMENT TEST - Attempt #1
+    Result: FAIL
+    Message: LP2to5 = 2145600.0Ω (expected 23.4–25.9Ω)<br>LP3to4 = 2206800.0Ω (expected 23.4–25.9Ω)
+    Pin Readings:
+        Pin 1 to 6 (L): 24.5
+        Pin 2 to 5 (L): 2145600.0
+        Pin 3 to 4 (L): 2206800.0
+        Pin 1 to 6 (R): 24.1
+        Pin 2 to 5 (R): 24.0
+        Pin 3 to 4 (R): 24.1
+
+[08:43:33] MEASUREMENT TEST - Attempt #2
+    Result: FAIL
+    Message: LP2to5 = 2164600.0Ω (expected 23.4–25.9Ω)<br>LP3to4 = 2178000.0Ω (expected 23.4–25.9Ω)
+    Pin Readings:
+        Pin 1 to 6 (L): 24.5
+        Pin 2 to 5 (L): 2164600.0
+        Pin 3 to 4 (L): 2178000.0
+        Pin 1 to 6 (R): 24.1
+        Pin 2 to 5 (R): 24.0
+        Pin 3 to 4 (R): 24.1
+
+[08:44:23] MEASUREMENT TEST - Attempt #3
+    Result: PASS
+    Message: All measurements within limits
+    Pin Readings:
+        Pin 1 to 6 (L): 24.7
+        Pin 2 to 5 (L): 24.7
+        Pin 3 to 4 (L): 24.2
+        Pin 1 to 6 (R): 24.1
+        Pin 2 to 5 (R): 24.0
+        Pin 3 to 4 (R): 24.1
+
+[08:44:33] HIPOT TEST - Attempt #1
+    Result: PASS
+    Message: PASS
+    Raw: PASS
+
+----------------------------------------------------------------------
+SESSION SUMMARY
+----------------------------------------------------------------------
+End Time:      2026-04-29 08:46:04
+Duration:      201.1 seconds
+Hipot Attempts:       1
+Measurement Attempts: 3
+
+FINAL RESULT: PASS
+Notes: Mode: normal | Hipot + Measuring completed successfully
+======================================================================

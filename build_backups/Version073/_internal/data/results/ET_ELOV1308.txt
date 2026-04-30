@@ -1,0 +1,49 @@
+======================================================================
+ELEMENT TESTER - TEST SESSION LOG
+======================================================================
+Session ID:    ET_ELOV1308
+Start Time:    2026-04-25 09:04:37
+Computer:      FRY-TESTER230
+Work Order:    78109
+Part Number:   8074598
+Configuration: {'voltage': 208, 'wattage': 7000, 'resistance_range': (16.8, 19.5)}
+----------------------------------------------------------------------
+
+[09:04:54] MEASUREMENT TEST - Attempt #1
+    Result: FAIL
+    Message: LP1to6 = 9.99999999e+37Ω (expected 16.8–19.5Ω)<br>RP1to6 = 3346600.0Ω (expected 16.8–19.5Ω)<br>RP2to5 = 3263900.0Ω (expected 16.8–19.5Ω)<br>RP3to4 = 3285400.0Ω (expected 16.8–19.5Ω)
+    Pin Readings:
+        Pin 1 to 6 (L): 9.99999999e+37
+        Pin 2 to 5 (L): 18.4
+        Pin 3 to 4 (L): 18.4
+        Pin 1 to 6 (R): 3346600.0
+        Pin 2 to 5 (R): 3263900.0
+        Pin 3 to 4 (R): 3285400.0
+
+[09:06:06] MEASUREMENT TEST - Attempt #2
+    Result: PASS
+    Message: All measurements within limits
+    Pin Readings:
+        Pin 1 to 6 (L): 18.5
+        Pin 2 to 5 (L): 18.4
+        Pin 3 to 4 (L): 18.4
+        Pin 1 to 6 (R): 18.4
+        Pin 2 to 5 (R): 17.9
+        Pin 3 to 4 (R): 18.3
+
+[09:06:16] HIPOT TEST - Attempt #1
+    Result: PASS
+    Message: PASS
+    Raw: PASS
+
+----------------------------------------------------------------------
+SESSION SUMMARY
+----------------------------------------------------------------------
+End Time:      2026-04-25 10:09:28
+Duration:      3891.3 seconds
+Hipot Attempts:       1
+Measurement Attempts: 2
+
+FINAL RESULT: PASS
+Notes: Mode: normal | Hipot + Measuring completed successfully
+======================================================================

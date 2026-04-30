@@ -1,0 +1,55 @@
+======================================================================
+ELEMENT TESTER - TEST SESSION LOG
+======================================================================
+Session ID:    ET_ELOV1444
+Start Time:    2026-04-29 16:59:13
+Computer:      FRY-TESTER238
+Work Order:    11111
+Part Number:   1111111
+Configuration: {'voltage': 240, 'wattage': 8500, 'resistance_range': (19.0, 21.3)}
+----------------------------------------------------------------------
+
+[16:59:30] MEASUREMENT TEST - Attempt #1
+    Result: FAIL
+    Message: Measurement out of tolerance<br>Measurement out of tolerance<br>Measurement out of tolerance<br>Measurement out of tolerance<br>Measurement out of tolerance<br>Measurement out of tolerance
+    Pin Readings:
+        Pin 1 to 6 (L): 18.5
+        Pin 2 to 5 (L): 18.9
+        Pin 3 to 4 (L): 18.2
+        Pin 1 to 6 (R): 18.3
+        Pin 2 to 5 (R): 18.4
+        Pin 3 to 4 (R): 18.5
+
+[16:59:30] MEASUREMENT TEST - Attempt #1
+    Result: FAIL
+    Message: Measurement out of tolerance<br>Measurement out of tolerance<br>Measurement out of tolerance<br>Measurement out of tolerance<br>Measurement out of tolerance<br>Measurement out of tolerance
+    Pin Readings:
+        Pin 1 to 6 (L): 18.5
+        Pin 2 to 5 (L): 18.9
+        Pin 3 to 4 (L): 18.2
+        Pin 1 to 6 (R): 18.3
+        Pin 2 to 5 (R): 18.4
+        Pin 3 to 4 (R): 18.5
+
+----------------------------------------------------------------------
+SESSION SUMMARY
+----------------------------------------------------------------------
+End Time:      2026-04-29 16:59:35
+Duration:      21.8 seconds
+Hipot Attempts:       0
+Measurement Attempts: 1
+
+FINAL RESULT: FAIL
+Notes: Mode: normal | Measuring failed: Measurement out of tolerance<br>Measurement out of tolerance<br>Measurement out of tolerance<br>Measurement out of tolerance<br>Measurement out of tolerance<br>Measurement out of tolerance (operator cancelled)
+======================================================================
+----------------------------------------------------------------------
+SESSION SUMMARY
+----------------------------------------------------------------------
+End Time:      2026-04-29 16:59:35
+Duration:      21.8 seconds
+Hipot Attempts:       0
+Measurement Attempts: 1
+
+FINAL RESULT: FAIL
+Notes: Mode: normal | Measuring failed: Measurement out of tolerance<br>Measurement out of tolerance<br>Measurement out of tolerance<br>Measurement out of tolerance<br>Measurement out of tolerance<br>Measurement out of tolerance (operator cancelled)
+======================================================================

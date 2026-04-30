@@ -1,0 +1,43 @@
+======================================================================
+ELEMENT TESTER - TEST SESSION LOG
+======================================================================
+Session ID:    ET_ELOV1365
+Start Time:    2026-04-27 13:22:45
+Computer:      FRY-TESTER238
+Work Order:    77889
+Part Number:   8074605
+Configuration: {'voltage': 230, 'wattage': 8500, 'resistance_range': (17.7, 18.9)}
+----------------------------------------------------------------------
+
+[13:23:03] MEASUREMENT TEST - Attempt #1
+    Result: PASS
+    Message: All measurements within limits
+    Pin Readings:
+        Pin 1 to 6 (L): 18.8
+        Pin 2 to 5 (L): 18.8
+        Pin 3 to 4 (L): 18.1
+        Pin 1 to 6 (R): 18.2
+        Pin 2 to 5 (R): 18.4
+        Pin 3 to 4 (R): 18.1
+
+[13:23:13] HIPOT TEST - Attempt #1
+    Result: FAIL
+    Message: Arc Detected: Unplug one element connector and hit Retry to test each side. Replace the faulted element.
+    Raw: Arc Detected: Unplug one element connector and hit Retry to test each side. Replace the faulted element.
+
+[13:23:36] HIPOT TEST - Attempt #2
+    Result: FAIL
+    Message: Arc Detected: Unplug one element connector and hit Retry to test each side. Replace the faulted element.
+    Raw: Arc Detected: Unplug one element connector and hit Retry to test each side. Replace the faulted element.
+
+----------------------------------------------------------------------
+SESSION SUMMARY
+----------------------------------------------------------------------
+End Time:      2026-04-27 13:23:38
+Duration:      53.0 seconds
+Hipot Attempts:       2
+Measurement Attempts: 1
+
+FINAL RESULT: FAIL
+Notes: Mode: normal | Hipot failed: Arc Detected: Unplug one element connector and hit Retry to test each side. Replace the faulted element. (operator cancelled)
+======================================================================

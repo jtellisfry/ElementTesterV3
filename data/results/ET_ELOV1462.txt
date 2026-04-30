@@ -1,0 +1,49 @@
+======================================================================
+ELEMENT TESTER - TEST SESSION LOG
+======================================================================
+Session ID:    ET_ELOV1462
+Start Time:    2026-04-30 09:05:42
+Computer:      FRY-TESTER238
+Work Order:    77865
+Part Number:   8074605
+Configuration: {'voltage': 230, 'wattage': 8500, 'resistance_range': (17.7, 18.9)}
+----------------------------------------------------------------------
+
+[09:06:00] MEASUREMENT TEST - Attempt #1
+    Result: PASS
+    Message: All measurements within limits
+    Pin Readings:
+        Pin 1 to 6 (L): 18.5
+        Pin 2 to 5 (L): 18.9
+        Pin 3 to 4 (L): 18.3
+        Pin 1 to 6 (R): 18.1
+        Pin 2 to 5 (R): 18.2
+        Pin 3 to 4 (R): 18.1
+
+[09:06:10] HIPOT TEST - Attempt #1
+    Result: FAIL
+    Message: Arc Detected: Unplug one element connector and hit Retry to test each side. Replace the faulted element.
+    Raw: Arc Detected: Unplug one element connector and hit Retry to test each side. Replace the faulted element.
+
+[09:07:27] MEASUREMENT TEST - Attempt #2
+    Result: FAIL
+    Message: Measurement out of tolerance<br>Measurement out of tolerance<br>Measurement out of tolerance<br>Measurement out of tolerance
+    Pin Readings:
+        Pin 1 to 6 (L): 3323800.0
+        Pin 2 to 5 (L): 3338000.0
+        Pin 3 to 4 (L): 3347900.0
+        Pin 1 to 6 (R): 3426400.0
+        Pin 2 to 5 (R): 18.2
+        Pin 3 to 4 (R): 18.1
+
+----------------------------------------------------------------------
+SESSION SUMMARY
+----------------------------------------------------------------------
+End Time:      2026-04-30 09:07:27
+Duration:      105.5 seconds
+Hipot Attempts:       1
+Measurement Attempts: 2
+
+FINAL RESULT: FAIL
+Notes: Mode: normal | Measuring failed: Measurement out of tolerance<br>Measurement out of tolerance<br>Measurement out of tolerance<br>Measurement out of tolerance (operator cancelled)
+======================================================================

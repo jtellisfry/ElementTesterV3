@@ -1,0 +1,1 @@
+2026-04-02 14:21:26 - changed 230 7000 range again. need to look into making a form that can pop up to change the ranges

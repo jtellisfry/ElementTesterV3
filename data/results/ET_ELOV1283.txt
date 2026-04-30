@@ -1,0 +1,44 @@
+======================================================================
+ELEMENT TESTER - TEST SESSION LOG
+======================================================================
+Session ID:    ET_ELOV1283
+Start Time:    2026-04-23 14:06:39
+Computer:      FRY-TESTER230
+Work Order:    77747
+Part Number:   8074599
+Configuration: {'voltage': 230, 'wattage': 7000, 'resistance_range': (20.0, 22.2)}
+----------------------------------------------------------------------
+
+[14:06:56] MEASUREMENT TEST - Attempt #1
+    Result: FAIL
+    Message: RP1to6 = 22.3Ω (expected 20.0–22.2Ω)<br>RP2to5 = 22.3Ω (expected 20.0–22.2Ω)
+    Pin Readings:
+        Pin 1 to 6 (L): 22.2
+        Pin 2 to 5 (L): 22.1
+        Pin 3 to 4 (L): 22.2
+        Pin 1 to 6 (R): 22.3
+        Pin 2 to 5 (R): 22.3
+        Pin 3 to 4 (R): 22.2
+
+[14:07:23] MEASUREMENT TEST - Attempt #2
+    Result: FAIL
+    Message: RP1to6 = 3423300.0Ω (expected 20.0–22.2Ω)<br>RP2to5 = 3456000.0Ω (expected 20.0–22.2Ω)<br>RP3to4 = 3486100.0Ω (expected 20.0–22.2Ω)
+    Pin Readings:
+        Pin 1 to 6 (L): 22.2
+        Pin 2 to 5 (L): 22.1
+        Pin 3 to 4 (L): 22.2
+        Pin 1 to 6 (R): 3423300.0
+        Pin 2 to 5 (R): 3456000.0
+        Pin 3 to 4 (R): 3486100.0
+
+----------------------------------------------------------------------
+SESSION SUMMARY
+----------------------------------------------------------------------
+End Time:      2026-04-23 14:07:25
+Duration:      45.6 seconds
+Hipot Attempts:       0
+Measurement Attempts: 2
+
+FINAL RESULT: FAIL
+Notes: Mode: normal | Measuring failed: RP1to6 = 3423300.0Ω (expected 20.0–22.2Ω)<br>RP2to5 = 3456000.0Ω (expected 20.0–22.2Ω)<br>RP3to4 = 3486100.0Ω (expected 20.0–22.2Ω) (operator cancelled)
+======================================================================

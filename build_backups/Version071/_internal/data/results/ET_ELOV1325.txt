@@ -1,0 +1,59 @@
+======================================================================
+ELEMENT TESTER - TEST SESSION LOG
+======================================================================
+Session ID:    ET_ELOV1325
+Start Time:    2026-04-26 09:56:01
+Computer:      FRY-TESTER230
+Work Order:    78109
+Part Number:   8074598
+Configuration: {'voltage': 208, 'wattage': 7000, 'resistance_range': (16.8, 19.5)}
+----------------------------------------------------------------------
+
+[09:56:17] MEASUREMENT TEST - Attempt #1
+    Result: PASS
+    Message: All measurements within limits
+    Pin Readings:
+        Pin 1 to 6 (L): 18.5
+        Pin 2 to 5 (L): 18.2
+        Pin 3 to 4 (L): 18.4
+        Pin 1 to 6 (R): 18.5
+        Pin 2 to 5 (R): 18.2
+        Pin 3 to 4 (R): 18.4
+
+[09:56:28] HIPOT TEST - Attempt #1
+    Result: FAIL
+    Message: Arc Detected: Unplug one element connector and hit Retry to test each side. Replace the faulted element.
+    Raw: Arc Detected: Unplug one element connector and hit Retry to test each side. Replace the faulted element.
+
+[09:59:07] HIPOT TEST - Attempt #2
+    Result: FAIL
+    Message: Arc Detected: Unplug one element connector and hit Retry to test each side. Replace the faulted element.
+    Raw: Arc Detected: Unplug one element connector and hit Retry to test each side. Replace the faulted element.
+
+[10:00:29] MEASUREMENT TEST - Attempt #2
+    Result: PASS
+    Message: All measurements within limits
+    Pin Readings:
+        Pin 1 to 6 (L): 18.5
+        Pin 2 to 5 (L): 18.2
+        Pin 3 to 4 (L): 18.4
+        Pin 1 to 6 (R): 18.5
+        Pin 2 to 5 (R): 18.2
+        Pin 3 to 4 (R): 18.4
+
+[10:00:40] HIPOT TEST - Attempt #3
+    Result: PASS
+    Message: PASS
+    Raw: PASS
+
+----------------------------------------------------------------------
+SESSION SUMMARY
+----------------------------------------------------------------------
+End Time:      2026-04-26 10:13:25
+Duration:      1044.7 seconds
+Hipot Attempts:       3
+Measurement Attempts: 2
+
+FINAL RESULT: PASS
+Notes: Mode: normal | Hipot + Measuring completed successfully
+======================================================================

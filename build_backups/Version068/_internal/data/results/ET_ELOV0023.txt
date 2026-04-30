@@ -1,0 +1,108 @@
+======================================================================
+ELEMENT TESTER - TEST SESSION LOG
+======================================================================
+Session ID:    ET_ELOV0023
+Start Time:    2026-04-20 05:53:51
+Computer:      FRY-TESTER230
+Work Order:    78108
+Part Number:   8074598
+Configuration: {'voltage': 208, 'wattage': 7000, 'resistance_range': (16.8, 19.5)}
+----------------------------------------------------------------------
+
+[05:54:19] MEASUREMENT TEST - Attempt #1
+    Result: PASS
+    Message: All measurements within limits
+    Pin Readings:
+        Pin 1 to 6 (L): 18.5
+        Pin 2 to 5 (L): 18.1
+        Pin 3 to 4 (L): 18.4
+        Pin 1 to 6 (R): 18.4
+        Pin 2 to 5 (R): 18.1
+        Pin 3 to 4 (R): 18.4
+
+[05:54:29] HIPOT TEST - Attempt #1
+    Result: FAIL
+    Message: Arc Detected: Unplug one element connector and hit Retry to test each side. Replace the faulted element.
+    Raw: Arc Detected: Unplug one element connector and hit Retry to test each side. Replace the faulted element.
+
+[05:54:57] HIPOT TEST - Attempt #2
+    Result: FAIL
+    Message: Hipot test failed: 01,ACW,Cont. Hi-Lmt,0.44,0.843,0.6
+    Raw: Hipot test failed: 01,ACW,Cont. Hi-Lmt,0.44,0.843,0.6
+
+[05:55:19] HIPOT TEST - Attempt #3
+    Result: FAIL
+    Message: Arc Detected: Unplug one element connector and hit Retry to test each side. Replace the faulted element.
+    Raw: Arc Detected: Unplug one element connector and hit Retry to test each side. Replace the faulted element.
+
+[05:55:53] MEASUREMENT TEST - Attempt #2
+    Result: FAIL
+    Message: LP1to6 = 3461600.0Ω (expected 16.8–19.5Ω)<br>LP2to5 = 3447200.0Ω (expected 16.8–19.5Ω)<br>LP3to4 = 3517800.0Ω (expected 16.8–19.5Ω)<br>RP3to4 = 3493600.0Ω (expected 16.8–19.5Ω)
+    Pin Readings:
+        Pin 1 to 6 (L): 3461600.0
+        Pin 2 to 5 (L): 3447200.0
+        Pin 3 to 4 (L): 3517800.0
+        Pin 1 to 6 (R): 18.4
+        Pin 2 to 5 (R): 18.0
+        Pin 3 to 4 (R): 3493600.0
+
+[05:56:51] MEASUREMENT TEST - Attempt #3
+    Result: PASS
+    Message: All measurements within limits
+    Pin Readings:
+        Pin 1 to 6 (L): 18.5
+        Pin 2 to 5 (L): 18.1
+        Pin 3 to 4 (L): 18.3
+        Pin 1 to 6 (R): 18.4
+        Pin 2 to 5 (R): 18.0
+        Pin 3 to 4 (R): 18.4
+
+[05:57:02] HIPOT TEST - Attempt #4
+    Result: FAIL
+    Message: Arc Detected: Unplug one element connector and hit Retry to test each side. Replace the faulted element.
+    Raw: Arc Detected: Unplug one element connector and hit Retry to test each side. Replace the faulted element.
+
+[05:58:54] MEASUREMENT TEST - Attempt #4
+    Result: FAIL
+    Message: LP1to6 = 3478100.0Ω (expected 16.8–19.5Ω)<br>LP2to5 = 3449800.0Ω (expected 16.8–19.5Ω)<br>LP3to4 = 3518400.0Ω (expected 16.8–19.5Ω)
+    Pin Readings:
+        Pin 1 to 6 (L): 3478100.0
+        Pin 2 to 5 (L): 3449800.0
+        Pin 3 to 4 (L): 3518400.0
+        Pin 1 to 6 (R): 18.4
+        Pin 2 to 5 (R): 18.0
+        Pin 3 to 4 (R): 18.4
+
+[05:59:29] MEASUREMENT TEST - Attempt #5
+    Result: FAIL
+    Message: RP1to6 = 3439100.0Ω (expected 16.8–19.5Ω)<br>RP2to5 = 3477600.0Ω (expected 16.8–19.5Ω)<br>RP3to4 = 3486300.0Ω (expected 16.8–19.5Ω)
+    Pin Readings:
+        Pin 1 to 6 (L): 18.4
+        Pin 2 to 5 (L): 18.1
+        Pin 3 to 4 (L): 18.3
+        Pin 1 to 6 (R): 3439100.0
+        Pin 2 to 5 (R): 3477600.0
+        Pin 3 to 4 (R): 3486300.0
+
+[05:59:58] MEASUREMENT TEST - Attempt #6
+    Result: FAIL
+    Message: LP1to6 = 3472500.0Ω (expected 16.8–19.5Ω)<br>RP1to6 = 3477700.0Ω (expected 16.8–19.5Ω)<br>LP2to5 = 3456200.0Ω (expected 16.8–19.5Ω)<br>RP2to5 = 3525700.0Ω (expected 16.8–19.5Ω)<br>LP3to4 = 3550100.0Ω (expected 16.8–19.5Ω)<br>RP3to4 = 3513800.0Ω (expected 16.8–19.5Ω)
+    Pin Readings:
+        Pin 1 to 6 (L): 3472500.0
+        Pin 2 to 5 (L): 3456200.0
+        Pin 3 to 4 (L): 3550100.0
+        Pin 1 to 6 (R): 3477700.0
+        Pin 2 to 5 (R): 3525700.0
+        Pin 3 to 4 (R): 3513800.0
+
+----------------------------------------------------------------------
+SESSION SUMMARY
+----------------------------------------------------------------------
+End Time:      2026-04-20 06:26:05
+Duration:      1934.3 seconds
+Hipot Attempts:       4
+Measurement Attempts: 6
+
+FINAL RESULT: FAIL
+Notes: Mode: normal | Measuring failed: LP1to6 = 3472500.0Ω (expected 16.8–19.5Ω)<br>RP1to6 = 3477700.0Ω (expected 16.8–19.5Ω)<br>LP2to5 = 3456200.0Ω (expected 16.8–19.5Ω)<br>RP2to5 = 3525700.0Ω (expected 16.8–19.5Ω)<br>LP3to4 = 3550100.0Ω (expected 16.8–19.5Ω)<br>RP3to4 = 3513800.0Ω (expected 16.8–19.5Ω) (operator cancelled)
+======================================================================

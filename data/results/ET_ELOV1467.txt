@@ -1,0 +1,33 @@
+======================================================================
+ELEMENT TESTER - TEST SESSION LOG
+======================================================================
+Session ID:    ET_ELOV1467
+Start Time:    2026-04-30 12:28:42
+Computer:      FRY-TESTER238
+Work Order:    77865
+Part Number:   8074605
+Configuration: {'voltage': 230, 'wattage': 8500, 'resistance_range': (17.7, 18.9)}
+----------------------------------------------------------------------
+
+[12:28:59] MEASUREMENT TEST - Attempt #1
+    Result: FAIL
+    Message: Measurement out of tolerance<br>Measurement out of tolerance<br>Measurement out of tolerance
+    Pin Readings:
+        Pin 1 to 6 (L): 18.7
+        Pin 2 to 5 (L): 2056000.0
+        Pin 3 to 4 (L): 3880500.0
+        Pin 1 to 6 (R): 18.1
+        Pin 2 to 5 (R): 18.6
+        Pin 3 to 4 (R): 3931300.0
+
+----------------------------------------------------------------------
+SESSION SUMMARY
+----------------------------------------------------------------------
+End Time:      2026-04-30 12:29:02
+Duration:      19.2 seconds
+Hipot Attempts:       0
+Measurement Attempts: 1
+
+FINAL RESULT: FAIL
+Notes: Mode: normal | Measuring failed: Measurement out of tolerance<br>Measurement out of tolerance<br>Measurement out of tolerance (operator cancelled)
+======================================================================

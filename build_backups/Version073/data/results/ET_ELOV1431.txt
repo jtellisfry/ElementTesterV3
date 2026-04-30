@@ -1,0 +1,41 @@
+======================================================================
+ELEMENT TESTER - TEST SESSION LOG
+======================================================================
+Session ID:    ET_ELOV1431
+Start Time:    2026-04-29 13:00:05
+Computer:      FRY-TESTER238
+Work Order:    11111
+Part Number:   1111111
+Configuration: {'voltage': 240, 'wattage': 8500, 'resistance_range': (19.0, 21.3)}
+----------------------------------------------------------------------
+
+[13:00:06] MEASUREMENT TEST - Attempt #1
+    Result: FAIL
+    Message: Invalid measurement test module: element_tester.programs.measurement_test.test_1_leftpin1to6
+
+[13:00:06] MEASUREMENT TEST - Attempt #1
+    Result: FAIL
+    Message: Invalid measurement test module: element_tester.programs.measurement_test.test_1_leftpin1to6
+
+----------------------------------------------------------------------
+SESSION SUMMARY
+----------------------------------------------------------------------
+End Time:      2026-04-29 13:00:15
+Duration:      10.2 seconds
+Hipot Attempts:       0
+Measurement Attempts: 1
+
+FINAL RESULT: FAIL
+Notes: Mode: normal | Measuring failed: Invalid measurement test module: element_tester.programs.measurement_test.test_1_leftpin1to6 (operator cancelled)
+======================================================================
+----------------------------------------------------------------------
+SESSION SUMMARY
+----------------------------------------------------------------------
+End Time:      2026-04-29 13:00:15
+Duration:      10.2 seconds
+Hipot Attempts:       0
+Measurement Attempts: 1
+
+FINAL RESULT: FAIL
+Notes: Mode: normal | Measuring failed: Invalid measurement test module: element_tester.programs.measurement_test.test_1_leftpin1to6 (operator cancelled)
+======================================================================

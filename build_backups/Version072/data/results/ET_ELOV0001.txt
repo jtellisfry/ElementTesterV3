@@ -1,0 +1,33 @@
+======================================================================
+ELEMENT TESTER - TEST SESSION LOG
+======================================================================
+Session ID:    ET_ELOV0001
+Start Time:    2026-04-18 12:04:42
+Computer:      FRY-TESTER230
+Work Order:    11111
+Part Number:   1111111
+Configuration: {'voltage': 208, 'wattage': 7000, 'resistance_range': (16.8, 19.5)}
+----------------------------------------------------------------------
+
+[12:05:23] MEASUREMENT TEST - Attempt #1
+    Result: FAIL
+    Message: LP1to6 = 9.99999999e+37Ω (expected 16.8–19.5Ω)<br>RP1to6 = 7484000.0Ω (expected 16.8–19.5Ω)<br>LP2to5 = 8042000.0Ω (expected 16.8–19.5Ω)<br>RP2to5 = 7582000.0Ω (expected 16.8–19.5Ω)<br>LP3to4 = 7752000.0Ω (expected 16.8–19.5Ω)<br>RP3to4 = 7679000.0Ω (expected 16.8–19.5Ω)
+    Pin Readings:
+        Pin 1 to 6 (L): 9.99999999e+37
+        Pin 2 to 5 (L): 8042000.0
+        Pin 3 to 4 (L): 7752000.0
+        Pin 1 to 6 (R): 7484000.0
+        Pin 2 to 5 (R): 7582000.0
+        Pin 3 to 4 (R): 7679000.0
+
+----------------------------------------------------------------------
+SESSION SUMMARY
+----------------------------------------------------------------------
+End Time:      2026-04-18 12:05:27
+Duration:      44.8 seconds
+Hipot Attempts:       0
+Measurement Attempts: 1
+
+FINAL RESULT: FAIL
+Notes: Mode: normal | Measuring failed: LP1to6 = 9.99999999e+37Ω (expected 16.8–19.5Ω)<br>RP1to6 = 7484000.0Ω (expected 16.8–19.5Ω)<br>LP2to5 = 8042000.0Ω (expected 16.8–19.5Ω)<br>RP2to5 = 7582000.0Ω (expected 16.8–19.5Ω)<br>LP3to4 = 7752000.0Ω (expected 16.8–19.5Ω)<br>RP3to4 = 7679000.0Ω (expected 16.8–19.5Ω) (operator cancelled)
+======================================================================

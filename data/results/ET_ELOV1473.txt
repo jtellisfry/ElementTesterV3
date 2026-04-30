@@ -1,0 +1,37 @@
+======================================================================
+ELEMENT TESTER - TEST SESSION LOG
+======================================================================
+Session ID:    ET_ELOV1473
+Start Time:    2026-04-30 16:07:46
+Computer:      FRY-JY52DX3
+Work Order:    SIM-WO-001
+Part Number:   SIM-PN-001
+Configuration: {'simulate': True, 'run_measurement': True, 'run_hypot': True, 'resistance_range': [5.0, 10.0], 'measurement': {'timeout_per_position_s': 1.0, 'meter_read_attempt_delay_s': 0.1, 'sim_values': {'pin1to6_L': 6.8, 'pin2to5_L': 7.2, 'pin3to4_L': 6.5, 'pin1to6_R': 6.7, 'pin2to5_R': 7.0, 'pin3to4_R': 6.6}}, 'hypot': {'mode': 'normal', 'simulated_pass': True, 'simulated_raw_result': 'PASS', 'max_attempts': 1}}
+----------------------------------------------------------------------
+
+[16:08:00] MEASUREMENT TEST - Attempt #1
+    Result: PASS
+    Message: PASS
+    Pin Readings:
+        Pin 1 to 6 (L): 6.8
+        Pin 2 to 5 (L): 7.2
+        Pin 3 to 4 (L): 6.5
+        Pin 1 to 6 (R): 6.7
+        Pin 2 to 5 (R): 7.0
+        Pin 3 to 4 (R): 6.6
+
+[16:08:00] HIPOT TEST - Attempt #1
+    Result: PASS
+    Message: PASS
+    Raw: PASS
+
+----------------------------------------------------------------------
+SESSION SUMMARY
+----------------------------------------------------------------------
+End Time:      2026-04-30 16:08:01
+Duration:      14.1 seconds
+Hipot Attempts:       1
+Measurement Attempts: 1
+
+FINAL RESULT: PASS
+======================================================================

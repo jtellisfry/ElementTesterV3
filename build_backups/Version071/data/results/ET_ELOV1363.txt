@@ -1,0 +1,85 @@
+======================================================================
+ELEMENT TESTER - TEST SESSION LOG
+======================================================================
+Session ID:    ET_ELOV1363
+Start Time:    2026-04-27 13:09:24
+Computer:      FRY-TESTER238
+Work Order:    77867
+Part Number:   8074605
+Configuration: {'voltage': 230, 'wattage': 8500, 'resistance_range': (17.7, 18.9)}
+----------------------------------------------------------------------
+
+[13:09:42] MEASUREMENT TEST - Attempt #1
+    Result: FAIL
+    Message: LP2to5 = 19.0Ω (expected 17.7–18.9Ω)
+    Pin Readings:
+        Pin 1 to 6 (L): 18.4
+        Pin 2 to 5 (L): 19.0
+        Pin 3 to 4 (L): 18.2
+        Pin 1 to 6 (R): 18.2
+        Pin 2 to 5 (R): 18.4
+        Pin 3 to 4 (R): 18.1
+
+[13:10:54] MEASUREMENT TEST - Attempt #2
+    Result: FAIL
+    Message: LP2to5 = 19.0Ω (expected 17.7–18.9Ω)
+    Pin Readings:
+        Pin 1 to 6 (L): 18.8
+        Pin 2 to 5 (L): 19.0
+        Pin 3 to 4 (L): 18.2
+        Pin 1 to 6 (R): 18.2
+        Pin 2 to 5 (R): 18.4
+        Pin 3 to 4 (R): 18.1
+
+[13:11:47] MEASUREMENT TEST - Attempt #3
+    Result: PASS
+    Message: All measurements within limits
+    Pin Readings:
+        Pin 1 to 6 (L): 18.5
+        Pin 2 to 5 (L): 18.9
+        Pin 3 to 4 (L): 18.2
+        Pin 1 to 6 (R): 18.2
+        Pin 2 to 5 (R): 18.4
+        Pin 3 to 4 (R): 18.1
+
+[13:11:57] HIPOT TEST - Attempt #1
+    Result: FAIL
+    Message: Hipot test failed: 01,ACW,Breakdown,1.28,>20.00,0.0
+    Raw: Hipot test failed: 01,ACW,Breakdown,1.28,>20.00,0.0
+
+[13:13:26] HIPOT TEST - Attempt #2
+    Result: FAIL
+    Message: Arc Detected: Unplug one element connector and hit Retry to test each side. Replace the faulted element.
+    Raw: Arc Detected: Unplug one element connector and hit Retry to test each side. Replace the faulted element.
+
+[13:14:32] HIPOT TEST - Attempt #3
+    Result: FAIL
+    Message: Hipot test failed: 01,ACW,Cont. Hi-Lmt,----,----,0.0
+    Raw: Hipot test failed: 01,ACW,Cont. Hi-Lmt,----,----,0.0
+
+[13:14:47] HIPOT TEST - Attempt #4
+    Result: FAIL
+    Message: Arc Detected: Unplug one element connector and hit Retry to test each side. Replace the faulted element.
+    Raw: Arc Detected: Unplug one element connector and hit Retry to test each side. Replace the faulted element.
+
+[13:15:08] HIPOT TEST - Attempt #5
+    Result: FAIL
+    Message: Arc Detected: Unplug one element connector and hit Retry to test each side. Replace the faulted element.
+    Raw: Arc Detected: Unplug one element connector and hit Retry to test each side. Replace the faulted element.
+
+[13:15:24] HIPOT TEST - Attempt #6
+    Result: FAIL
+    Message: Arc Detected: Unplug one element connector and hit Retry to test each side. Replace the faulted element.
+    Raw: Arc Detected: Unplug one element connector and hit Retry to test each side. Replace the faulted element.
+
+----------------------------------------------------------------------
+SESSION SUMMARY
+----------------------------------------------------------------------
+End Time:      2026-04-27 13:16:18
+Duration:      413.8 seconds
+Hipot Attempts:       6
+Measurement Attempts: 3
+
+FINAL RESULT: FAIL
+Notes: Mode: normal | Hipot failed: Arc Detected: Unplug one element connector and hit Retry to test each side. Replace the faulted element. (operator cancelled)
+======================================================================

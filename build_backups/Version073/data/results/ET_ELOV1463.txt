@@ -1,0 +1,97 @@
+======================================================================
+ELEMENT TESTER - TEST SESSION LOG
+======================================================================
+Session ID:    ET_ELOV1463
+Start Time:    2026-04-30 09:08:23
+Computer:      FRY-TESTER238
+Work Order:    77865
+Part Number:   8074605
+Configuration: {'voltage': 230, 'wattage': 8500, 'resistance_range': (17.7, 18.9)}
+----------------------------------------------------------------------
+
+[09:08:40] MEASUREMENT TEST - Attempt #1
+    Result: FAIL
+    Message: Measurement out of tolerance
+    Pin Readings:
+        Pin 1 to 6 (L): 18.5
+        Pin 2 to 5 (L): 19.0
+        Pin 3 to 4 (L): 18.3
+        Pin 1 to 6 (R): 18.1
+        Pin 2 to 5 (R): 18.2
+        Pin 3 to 4 (R): 18.1
+
+[09:08:59] MEASUREMENT TEST - Attempt #2
+    Result: FAIL
+    Message: Measurement out of tolerance
+    Pin Readings:
+        Pin 1 to 6 (L): 18.6
+        Pin 2 to 5 (L): 19.0
+        Pin 3 to 4 (L): 18.3
+        Pin 1 to 6 (R): 18.1
+        Pin 2 to 5 (R): 18.2
+        Pin 3 to 4 (R): 18.1
+
+[09:09:52] MEASUREMENT TEST - Attempt #3
+    Result: PASS
+    Message: All measurements within limits
+    Pin Readings:
+        Pin 1 to 6 (L): 18.6
+        Pin 2 to 5 (L): 18.9
+        Pin 3 to 4 (L): 18.3
+        Pin 1 to 6 (R): 18.1
+        Pin 2 to 5 (R): 18.2
+        Pin 3 to 4 (R): 18.1
+
+[09:10:02] HIPOT TEST - Attempt #1
+    Result: FAIL
+    Message: Arc Detected: Unplug one element connector and hit Retry to test each side. Replace the faulted element.
+    Raw: Arc Detected: Unplug one element connector and hit Retry to test each side. Replace the faulted element.
+
+[09:10:36] MEASUREMENT TEST - Attempt #4
+    Result: FAIL
+    Message: Measurement out of tolerance
+    Pin Readings:
+        Pin 1 to 6 (L): 18.7
+        Pin 2 to 5 (L): 19.0
+        Pin 3 to 4 (L): 18.3
+        Pin 1 to 6 (R): 18.1
+        Pin 2 to 5 (R): 18.2
+        Pin 3 to 4 (R): 18.1
+
+[09:11:00] MEASUREMENT TEST - Attempt #5
+    Result: PASS
+    Message: All measurements within limits
+    Pin Readings:
+        Pin 1 to 6 (L): 18.5
+        Pin 2 to 5 (L): 18.9
+        Pin 3 to 4 (L): 18.3
+        Pin 1 to 6 (R): 18.1
+        Pin 2 to 5 (R): 18.2
+        Pin 3 to 4 (R): 18.1
+
+[09:11:10] HIPOT TEST - Attempt #2
+    Result: FAIL
+    Message: Arc Detected: Unplug one element connector and hit Retry to test each side. Replace the faulted element.
+    Raw: Arc Detected: Unplug one element connector and hit Retry to test each side. Replace the faulted element.
+
+[09:15:11] HIPOT TEST - Attempt #3
+    Result: FAIL
+    Message: Arc Detected: Unplug one element connector and hit Retry to test each side. Replace the faulted element.
+    Raw: Arc Detected: Unplug one element connector and hit Retry to test each side. Replace the faulted element.
+
+[09:15:26] HIPOT TEST - Attempt #4
+    Result: PASS
+    Message: PASS
+    Raw: PASS
+
+----------------------------------------------------------------------
+SESSION SUMMARY
+----------------------------------------------------------------------
+End Time:      2026-04-30 09:15:37
+Duration:      433.5 seconds
+Hipot Attempts:       4
+Measurement Attempts: 5
+
+FINAL RESULT: FAIL
+Notes: Mode: normal | Hipot failed: PASS (operator cancelled)
+======================================================================

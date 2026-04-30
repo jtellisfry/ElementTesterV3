@@ -1,0 +1,66 @@
+======================================================================
+ELEMENT TESTER - TEST SESSION LOG
+======================================================================
+Session ID:    ET_ELOV1465
+Start Time:    2026-04-30 10:38:10
+Computer:      FRY-TESTER230
+Work Order:    41650
+Part Number:   8074598
+Configuration: {'voltage': 208, 'wattage': 7000, 'resistance_range': (16.8, 19.5)}
+----------------------------------------------------------------------
+
+[10:38:27] MEASUREMENT TEST - Attempt #1
+    Result: FAIL
+    Message: LP1to6 = 22.4Ω (expected 16.8–19.5Ω)<br>RP1to6 = 22.1Ω (expected 16.8–19.5Ω)<br>LP2to5 = 22.1Ω (expected 16.8–19.5Ω)<br>RP2to5 = 22.4Ω (expected 16.8–19.5Ω)<br>LP3to4 = 22.2Ω (expected 16.8–19.5Ω)<br>RP3to4 = 22.3Ω (expected 16.8–19.5Ω)
+    Pin Readings:
+        Pin 1 to 6 (L): 22.4
+        Pin 2 to 5 (L): 22.1
+        Pin 3 to 4 (L): 22.2
+        Pin 1 to 6 (R): 22.1
+        Pin 2 to 5 (R): 22.4
+        Pin 3 to 4 (R): 22.3
+
+[10:39:46] MEASUREMENT TEST - Attempt #2
+    Result: FAIL
+    Message: LP1to6 = 22.4Ω (expected 16.8–19.5Ω)<br>RP1to6 = 22.1Ω (expected 16.8–19.5Ω)<br>LP2to5 = 22.1Ω (expected 16.8–19.5Ω)<br>RP2to5 = 22.4Ω (expected 16.8–19.5Ω)<br>LP3to4 = 22.2Ω (expected 16.8–19.5Ω)<br>RP3to4 = 22.3Ω (expected 16.8–19.5Ω)
+    Pin Readings:
+        Pin 1 to 6 (L): 22.4
+        Pin 2 to 5 (L): 22.1
+        Pin 3 to 4 (L): 22.2
+        Pin 1 to 6 (R): 22.1
+        Pin 2 to 5 (R): 22.4
+        Pin 3 to 4 (R): 22.3
+
+[10:40:24] MEASUREMENT TEST - Attempt #3
+    Result: FAIL
+    Message: LP1to6 = 22.4Ω (expected 16.8–19.5Ω)<br>RP1to6 = 22.1Ω (expected 16.8–19.5Ω)<br>LP2to5 = 22.1Ω (expected 16.8–19.5Ω)<br>RP2to5 = 22.4Ω (expected 16.8–19.5Ω)<br>LP3to4 = 22.3Ω (expected 16.8–19.5Ω)<br>RP3to4 = 22.3Ω (expected 16.8–19.5Ω)
+    Pin Readings:
+        Pin 1 to 6 (L): 22.4
+        Pin 2 to 5 (L): 22.1
+        Pin 3 to 4 (L): 22.3
+        Pin 1 to 6 (R): 22.1
+        Pin 2 to 5 (R): 22.4
+        Pin 3 to 4 (R): 22.3
+
+[10:41:40] MEASUREMENT TEST - Attempt #4
+    Result: FAIL
+    Message: LP1to6 = 22.4Ω (expected 16.8–19.5Ω)<br>RP1to6 = 22.1Ω (expected 16.8–19.5Ω)<br>LP2to5 = 22.1Ω (expected 16.8–19.5Ω)<br>RP2to5 = 9.99999999e+37Ω (expected 16.8–19.5Ω)<br>LP3to4 = 22.2Ω (expected 16.8–19.5Ω)<br>RP3to4 = 3443700.0Ω (expected 16.8–19.5Ω)
+    Pin Readings:
+        Pin 1 to 6 (L): 22.4
+        Pin 2 to 5 (L): 22.1
+        Pin 3 to 4 (L): 22.2
+        Pin 1 to 6 (R): 22.1
+        Pin 2 to 5 (R): 9.99999999e+37
+        Pin 3 to 4 (R): 3443700.0
+
+----------------------------------------------------------------------
+SESSION SUMMARY
+----------------------------------------------------------------------
+End Time:      2026-04-30 10:41:53
+Duration:      223.4 seconds
+Hipot Attempts:       0
+Measurement Attempts: 4
+
+FINAL RESULT: FAIL
+Notes: Mode: normal | Measuring failed: LP1to6 = 22.4Ω (expected 16.8–19.5Ω)<br>RP1to6 = 22.1Ω (expected 16.8–19.5Ω)<br>LP2to5 = 22.1Ω (expected 16.8–19.5Ω)<br>RP2to5 = 9.99999999e+37Ω (expected 16.8–19.5Ω)<br>LP3to4 = 22.2Ω (expected 16.8–19.5Ω)<br>RP3to4 = 3443700.0Ω (expected 16.8–19.5Ω) (operator cancelled)
+======================================================================

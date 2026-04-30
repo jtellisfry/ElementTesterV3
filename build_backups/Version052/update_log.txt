@@ -1,0 +1,1 @@
+2026-04-20 08:32:38 - updating ranges and scanning.py file to have the last revision be accurate. trying to find the sweet spot for the 230 elements because they arent on the electric fryer element table

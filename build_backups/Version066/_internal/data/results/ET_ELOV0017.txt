@@ -1,0 +1,69 @@
+======================================================================
+ELEMENT TESTER - TEST SESSION LOG
+======================================================================
+Session ID:    ET_ELOV0017
+Start Time:    2026-04-19 12:45:16
+Computer:      FRY-TESTER230
+Work Order:    78107
+Part Number:   8074598
+Configuration: {'voltage': 208, 'wattage': 7000, 'resistance_range': (16.8, 19.5)}
+----------------------------------------------------------------------
+
+[12:45:43] MEASUREMENT TEST - Attempt #1
+    Result: PASS
+    Message: All measurements within limits
+    Pin Readings:
+        Pin 1 to 6 (L): 18.5
+        Pin 2 to 5 (L): 18.1
+        Pin 3 to 4 (L): 18.4
+        Pin 1 to 6 (R): 18.4
+        Pin 2 to 5 (R): 18.0
+        Pin 3 to 4 (R): 18.4
+
+[12:45:53] HIPOT TEST - Attempt #1
+    Result: FAIL
+    Message: Hipot test failed: 01,ACW,Breakdown,1.14,>20.00,1.6
+    Raw: Hipot test failed: 01,ACW,Breakdown,1.14,>20.00,1.6
+
+[12:46:42] HIPOT TEST - Attempt #2
+    Result: FAIL
+    Message: Arc Detected: Unplug one element connector and hit Retry to test each side. Replace the faulted element.
+    Raw: Arc Detected: Unplug one element connector and hit Retry to test each side. Replace the faulted element.
+
+[12:47:09] HIPOT TEST - Attempt #3
+    Result: FAIL
+    Message: Arc Detected: Unplug one element connector and hit Retry to test each side. Replace the faulted element.
+    Raw: Arc Detected: Unplug one element connector and hit Retry to test each side. Replace the faulted element.
+
+[12:47:29] HIPOT TEST - Attempt #4
+    Result: PASS
+    Message: PASS
+    Raw: PASS
+
+[12:50:31] MEASUREMENT TEST - Attempt #2
+    Result: PASS
+    Message: All measurements within limits
+    Pin Readings:
+        Pin 1 to 6 (L): 18.5
+        Pin 2 to 5 (L): 18.1
+        Pin 3 to 4 (L): 18.4
+        Pin 1 to 6 (R): 18.5
+        Pin 2 to 5 (R): 18.2
+        Pin 3 to 4 (R): 18.2
+
+[12:50:41] HIPOT TEST - Attempt #5
+    Result: PASS
+    Message: PASS
+    Raw: PASS
+
+----------------------------------------------------------------------
+SESSION SUMMARY
+----------------------------------------------------------------------
+End Time:      2026-04-19 14:35:56
+Duration:      6640.7 seconds
+Hipot Attempts:       5
+Measurement Attempts: 2
+
+FINAL RESULT: PASS
+Notes: Mode: normal | Hipot + Measuring completed successfully
+======================================================================
