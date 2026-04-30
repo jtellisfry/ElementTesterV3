@@ -1,1 +1,0 @@
-2026-03-06 13:51:55 - updating the logic for the file_index 2 command when the uut is a 440 or 480. it wasnt switching the file index properly on the instrument and getting stuck

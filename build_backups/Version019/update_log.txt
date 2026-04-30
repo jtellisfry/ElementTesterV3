@@ -1,1 +1,0 @@
-2026-03-06 13:21:29 - updated timeout time when the voltage is 440 or 480 so that it does the m2 hypot test, which is dc voltage and takes longer

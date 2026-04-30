@@ -1,1 +1,0 @@
-2026-04-17 16:03:21 - updated all the ranges for the elements to match the official ranges given from the electric fryers sheet with the h-series amp draw and other information

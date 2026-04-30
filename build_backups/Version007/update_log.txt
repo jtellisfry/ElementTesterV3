@@ -1,1 +1,0 @@
-2026-03-04 09:31:04 - This is actually the most recent change when it comes to printing offline and how the build_application.py file works. this should fix the issue on RE when it comes to the tester not printing when its offline

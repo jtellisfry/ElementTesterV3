@@ -1,1 +1,0 @@
-2026-03-10 08:15:05 - change the range for 220/8500, increased the minimum and the maximum
