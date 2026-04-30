@@ -1,0 +1,1 @@
+2026-03-04 10:12:04 - Implementing yet another change to hopefully fix the printing issue we're having with printing the qc ticket while offline

@@ -1,0 +1,55 @@
+======================================================================
+ELEMENT TESTER - TEST SESSION LOG
+======================================================================
+Session ID:    ET_ELOV1438
+Start Time:    2026-04-29 13:40:56
+Computer:      FRY-TESTER238
+Work Order:    11111
+Part Number:   1111111
+Configuration: {'voltage': 240, 'wattage': 8500, 'resistance_range': (19.0, 21.3)}
+----------------------------------------------------------------------
+
+[13:41:14] MEASUREMENT TEST - Attempt #1
+    Result: FAIL
+    Message: Measurement out of tolerance<br>Measurement out of tolerance<br>Measurement out of tolerance<br>Measurement out of tolerance
+    Pin Readings:
+        Pin 1 to 6 (L): 3372800.0
+        Pin 2 to 5 (L): 3386500.0
+        Pin 3 to 4 (L): 3388300.0
+        Pin 1 to 6 (R): 9.99999999e+37
+        Pin 2 to 5 (R): 20.1
+        Pin 3 to 4 (R): 19.7
+
+[13:41:14] MEASUREMENT TEST - Attempt #1
+    Result: FAIL
+    Message: Measurement out of tolerance<br>Measurement out of tolerance<br>Measurement out of tolerance<br>Measurement out of tolerance
+    Pin Readings:
+        Pin 1 to 6 (L): 3372800.0
+        Pin 2 to 5 (L): 3386500.0
+        Pin 3 to 4 (L): 3388300.0
+        Pin 1 to 6 (R): 9.99999999e+37
+        Pin 2 to 5 (R): 20.1
+        Pin 3 to 4 (R): 19.7
+
+[13:41:39] MEASUREMENT TEST - Attempt #2
+    Result: PASS
+    Message: All measurements within limits
+    Pin Readings:
+        Pin 1 to 6 (L): 20.1
+        Pin 2 to 5 (L): 20.9
+        Pin 3 to 4 (L): 19.7
+        Pin 1 to 6 (R): 19.5
+        Pin 2 to 5 (R): 20.0
+        Pin 3 to 4 (R): 19.7
+
+[13:41:39] MEASUREMENT TEST - Attempt #2
+    Result: PASS
+    Message: All measurements within limits
+    Pin Readings:
+        Pin 1 to 6 (L): 20.1
+        Pin 2 to 5 (L): 20.9
+        Pin 3 to 4 (L): 19.7
+        Pin 1 to 6 (R): 19.5
+        Pin 2 to 5 (R): 20.0
+        Pin 3 to 4 (R): 19.7
+

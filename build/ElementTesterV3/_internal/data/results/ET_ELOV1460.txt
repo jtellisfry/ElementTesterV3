@@ -1,0 +1,49 @@
+======================================================================
+ELEMENT TESTER - TEST SESSION LOG
+======================================================================
+Session ID:    ET_ELOV1460
+Start Time:    2026-04-30 09:01:24
+Computer:      FRY-TESTER238
+Work Order:    78883
+Part Number:   8074599
+Configuration: {'voltage': 230, 'wattage': 7000, 'resistance_range': (20.0, 23.2)}
+----------------------------------------------------------------------
+
+[09:01:41] MEASUREMENT TEST - Attempt #1
+    Result: FAIL
+    Message: Measurement out of tolerance<br>Measurement out of tolerance<br>Measurement out of tolerance<br>Measurement out of tolerance<br>Measurement out of tolerance<br>Measurement out of tolerance
+    Pin Readings:
+        Pin 1 to 6 (L): 3340500.0
+        Pin 2 to 5 (L): 3342500.0
+        Pin 3 to 4 (L): 3381700.0
+        Pin 1 to 6 (R): 3397600.0
+        Pin 2 to 5 (R): 3399800.0
+        Pin 3 to 4 (R): 3385100.0
+
+[09:02:12] MEASUREMENT TEST - Attempt #2
+    Result: PASS
+    Message: All measurements within limits
+    Pin Readings:
+        Pin 1 to 6 (L): 22.3
+        Pin 2 to 5 (L): 22.8
+        Pin 3 to 4 (L): 22.1
+        Pin 1 to 6 (R): 22.5
+        Pin 2 to 5 (R): 22.4
+        Pin 3 to 4 (R): 22.3
+
+[09:02:23] HIPOT TEST - Attempt #1
+    Result: PASS
+    Message: PASS
+    Raw: PASS
+
+----------------------------------------------------------------------
+SESSION SUMMARY
+----------------------------------------------------------------------
+End Time:      2026-04-30 09:02:35
+Duration:      71.0 seconds
+Hipot Attempts:       1
+Measurement Attempts: 2
+
+FINAL RESULT: PASS
+Notes: Mode: normal | Hipot + Measuring completed successfully
+======================================================================

@@ -1,0 +1,1 @@
+2026-03-18 16:19:10 - increased the increased the minimum and maximum range for the 208 7000 elements because of the extra resistance being added because of the relays inside the tester

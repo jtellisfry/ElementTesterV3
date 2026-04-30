@@ -1,0 +1,33 @@
+======================================================================
+ELEMENT TESTER - TEST SESSION LOG
+======================================================================
+Session ID:    ET_ELOV1212
+Start Time:    2026-04-21 11:01:30
+Computer:      FRY-TESTER238
+Work Order:    77859
+Part Number:   8074703
+Configuration: {'voltage': 208, 'wattage': 8500, 'resistance_range': (13.9, 16.6)}
+----------------------------------------------------------------------
+
+[11:01:47] MEASUREMENT TEST - Attempt #1
+    Result: FAIL
+    Message: LP1to6 = 2100000.0Ω (expected 13.9–16.6Ω)<br>LP2to5 = 2081400.0Ω (expected 13.9–16.6Ω)<br>RP3to4 = 4041000.0Ω (expected 13.9–16.6Ω)
+    Pin Readings:
+        Pin 1 to 6 (L): 2100000.0
+        Pin 2 to 5 (L): 2081400.0
+        Pin 3 to 4 (L): 15.3
+        Pin 1 to 6 (R): 15.0
+        Pin 2 to 5 (R): 14.9
+        Pin 3 to 4 (R): 4041000.0
+
+----------------------------------------------------------------------
+SESSION SUMMARY
+----------------------------------------------------------------------
+End Time:      2026-04-21 11:01:51
+Duration:      21.0 seconds
+Hipot Attempts:       0
+Measurement Attempts: 1
+
+FINAL RESULT: FAIL
+Notes: Mode: normal | Measuring failed: LP1to6 = 2100000.0Ω (expected 13.9–16.6Ω)<br>LP2to5 = 2081400.0Ω (expected 13.9–16.6Ω)<br>RP3to4 = 4041000.0Ω (expected 13.9–16.6Ω) (operator cancelled)
+======================================================================
